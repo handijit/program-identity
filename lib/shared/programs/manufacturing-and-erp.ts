@@ -3,6 +3,131 @@
 // A program is listed once its glyph is drawn in ../glyphs/manufacturing-and-erp.ts.
 import type { GlyphName } from "../glyphs";
 
-export const manufacturingAndErpPrograms = {} as const satisfies Readonly<
+export const manufacturingAndErpPrograms = {
+  erp: { name: "ERP Yazılımı", glyph: "factory-ledger" },
+  mrp: { name: "MRP Yazılımı", glyph: "material-tree" },
+  "maliyet-hesaplama": {
+    name: "Maliyet Hesaplama Programı",
+    glyph: "cost-calculator",
+  },
+  oee: { name: "OEE Takip Sistemi", glyph: "oee-gauge" },
+  uretim: { name: "Üretim Takip Programı", glyph: "work-order-clipboard" },
+  "uretim-planlama": { name: "Üretim Planlama Programı", glyph: "gantt-bars" },
+  "uretim-izlenebilirlik": {
+    name: "Üretim İzlenebilirlik Sistemi",
+    glyph: "lot-trace-chain",
+  },
+  "urun-konfiguratoru": {
+    name: "Ürün Konfigüratörü Yazılımı",
+    glyph: "option-sliders",
+  },
+  "barkodlu-uretim": {
+    name: "Barkodlu Üretim Takip Sistemi",
+    glyph: "barcode-gun",
+  },
+  "insaat-erp": { name: "İnşaat ERP Yazılımı", glyph: "brick-wall" },
+  "yedek-parca-erp": { name: "Yedek Parça ERP Yazılımı", glyph: "brake-disc" },
+  "ecza-deposu-erp": {
+    name: "Ecza Deposu ERP Yazılımı",
+    glyph: "medicine-carton",
+  },
+  "ambalaj-erp": { name: "Ambalaj ERP Yazılımı", glyph: "corrugated-carton" },
+  "ayakkabi-erp": { name: "Ayakkabı ERP Yazılımı", glyph: "leather-shoe" },
+  "boya-erp": { name: "Boya ERP Yazılımı", glyph: "paint-bucket" },
+  "cam-erp": { name: "Cam ERP Yazılımı", glyph: "glass-pane" },
+  "dokum-erp": { name: "Döküm ERP Yazılımı", glyph: "metal-ingot" },
+  "fason-uretim-erp": {
+    name: "Fason Üretim ERP Yazılımı",
+    glyph: "consignment-crate",
+  },
+  "gida-erp": { name: "Gıda ERP Yazılımı", glyph: "food-jar" },
+  "kimya-erp": { name: "Kimya ERP Yazılımı", glyph: "chemical-drum" },
+  "konfeksiyon-erp": { name: "Konfeksiyon ERP Yazılımı", glyph: "t-shirt" },
+  "kozmetik-erp": { name: "Kozmetik ERP Yazılımı", glyph: "cream-jar" },
+  "makine-imalat-erp": {
+    name: "Makine İmalat ERP Yazılımı",
+    glyph: "machine-nameplate",
+  },
+  "mermer-erp": { name: "Mermer ERP Yazılımı", glyph: "marble-slab" },
+  "metal-isleme-erp": {
+    name: "Metal İşleme ERP Yazılımı",
+    glyph: "steel-bar-stock",
+  },
+  "mobilya-erp": { name: "Mobilya ERP Yazılımı", glyph: "armchair" },
+  "otomotiv-yan-sanayi-erp": {
+    name: "Otomotiv Yan Sanayi ERP Yazılımı",
+    glyph: "car-door-panel",
+  },
+  "plastik-erp": { name: "Plastik ERP Yazılımı", glyph: "plastic-pellets" },
+  "tekstil-erp": { name: "Tekstil ERP Yazılımı", glyph: "fabric-roll" },
+  "ambalaj-uretim": {
+    name: "Ambalaj Üretim Takip Yazılımı",
+    glyph: "die-cutting-press",
+  },
+  "ayakkabi-uretim": {
+    name: "Ayakkabı Üretim Takip Yazılımı",
+    glyph: "sole-press",
+  },
+  "cam-uretim": {
+    name: "Cam Üretim Takip Yazılımı",
+    glyph: "glass-tempering-furnace",
+  },
+  "dokum-uretim": {
+    name: "Döküm Üretim Takip Yazılımı",
+    glyph: "foundry-ladle",
+  },
+  "fason-uretim": {
+    name: "Fason Üretim Takip Yazılımı",
+    glyph: "contract-conveyor",
+  },
+  "gida-uretim": {
+    name: "Gıda Üretim Takip Yazılımı",
+    glyph: "cooking-kettle",
+  },
+  "kalip-uretim": {
+    name: "Kalıp Üretim Takip Yazılımı",
+    glyph: "spark-erosion-machine",
+  },
+  "kimya-uretim": {
+    name: "Kimya Üretim Takip Yazılımı",
+    glyph: "chemical-reactor",
+  },
+  "konfeksiyon-uretim": {
+    name: "Konfeksiyon Üretim Takip Yazılımı",
+    glyph: "sewing-machine",
+  },
+  "kozmetik-uretim": {
+    name: "Kozmetik Üretim Takip Yazılımı",
+    glyph: "filling-nozzle",
+  },
+  "makine-imalat-uretim": {
+    name: "Makine İmalat Üretim Takip Yazılımı",
+    glyph: "overhead-crane-hook",
+  },
+  "matbaa-uretim": {
+    name: "Matbaa Üretim Takip Yazılımı",
+    glyph: "printing-press",
+  },
+  "metal-isleme-uretim": {
+    name: "Metal İşleme Üretim Takip Yazılımı",
+    glyph: "cnc-lathe",
+  },
+  "mobilya-uretim": {
+    name: "Mobilya Üretim Takip Yazılımı",
+    glyph: "upholstery-stapler",
+  },
+  "otomotiv-yan-sanayi-uretim": {
+    name: "Otomotiv Yan Sanayi Üretim Takip Yazılımı",
+    glyph: "stamping-press",
+  },
+  "plastik-uretim": {
+    name: "Plastik Üretim Takip Yazılımı",
+    glyph: "injection-mold-press",
+  },
+  "tekstil-uretim": {
+    name: "Tekstil Üretim Takip Yazılımı",
+    glyph: "weaving-loom",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;
