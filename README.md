@@ -1,0 +1,116 @@
+# @handijitcom/program-identity
+
+[![npm version](https://img.shields.io/npm/v/@handijitcom/program-identity.svg)](https://www.npmjs.com/package/@handijitcom/program-identity)
+[![license](https://img.shields.io/npm/l/@handijitcom/program-identity.svg)](./LICENSE)
+
+The logo template of every Han Dijit desktop program (program-docs D35). A program gives its
+**name** and a **glyph**; the package draws the logo and writes the app icons, the in-app logo
+and the download page image.
+
+- **One template.** A cobalt tile (rx 27.6) with a soft glow, a fading dot grid and a thin white
+  edge; a Han Dijit sector pictogram on a 24 grid; by size, the deep cobalt band with the official
+  horizontal Han Dijit logo (96 px and up), a slim band (32–95 px) or no band with a heavier
+  pictogram (below 32 px).
+- **Optical sizing.** Every pictogram gets the same drawn area (820, 1050, 1450 tile units² by
+  layout), capped by the layout's box, centred on its drawn centre; the stroke is the same visual
+  weight in every pictogram (3.4 from 128 px, 4 from 48, 5 from 24, 6.5 below).
+- **Single source.** Colours, the logo paths and the display font come from
+  `@handijitcom/ui/design` (ORTAK.md section 15).
+- **Registry.** Two programs never share a glyph; the registry is keyed by the program id (D36).
+
+## Installation
+
+```sh
+npm install --save-dev @handijitcom/program-identity @handijitcom/ui
+```
+
+| Entry                                            | Runs in         | Needs                                               |
+| ------------------------------------------------ | --------------- | --------------------------------------------------- |
+| `@handijitcom/program-identity`                  | anywhere (pure) | `@handijitcom/ui`                                   |
+| `@handijitcom/program-identity/react`            | a page          | `react` 19                                          |
+| `@handijitcom/program-identity/node` and the bin | Node 24+        | `@resvg/resvg-js` (a dependency; prebuilt binaries) |
+
+## Building a program's icons
+
+In the program's `package.json`:
+
+```json
+{ "handijitProgram": { "name": "Oto Servis Takip Programı", "glyph": "car" } }
+```
+
+An optional `"id"` must equal the derived one (`oto-servis`). Then:
+
+```sh
+npx handijit-program-identity build            # into ./build
+npx handijit-program-identity build --out icons
+```
+
+| File                                           | What                                                        |
+| ---------------------------------------------- | ----------------------------------------------------------- |
+| `<id>.icns`                                    | macOS, the tile on Apple's 824/1024 grid, ten PNG entries   |
+| `<id>.ico`                                     | Windows, PNG entries 16…256                                 |
+| `<id>.png`, `png/<id>-<size>.png`              | 1024, and 16, 24, 32, 48, 64, 128, 256, 512, 1024           |
+| `svg/<id>-full.svg`, `-slim.svg`, `-none.svg`  | the three layouts (256, 64, 16 px)                          |
+| `svg/<id>-logo.svg`                            | the in-app logo (full layout, for a splash or about screen) |
+| `download/<id>-1200x630.png`, `-2400x1260.png` | the download page image                                     |
+
+Every pixel size is drawn for itself: its layout and its stroke weight. A refusal exits with 1
+and its code (`GLYPH_TAKEN`, `GLYPH_MISMATCH`, `UNKNOWN_GLYPH`, `INVALID_NAME`, `NO_PROGRAM`).
+
+## API
+
+```ts
+import {
+  displayName,
+  programId,
+  programLogoSvg,
+} from "@handijitcom/program-identity";
+
+displayName("Oto Servis Takip Programı"); // "Han Dijit Oto Servis" (D28)
+programId("Beyaz Eşya Servis Takip Programı"); // "beyaz-esya-servis" (D36)
+programLogoSvg({
+  glyph: "car",
+  size: 64,
+  label: "Han Dijit Oto Servis logosu",
+});
+```
+
+- `programLogoSvg({ glyph, size, guides?, label?, idPrefix? })`: a standalone SVG, `role="img"`.
+- `programLogoMarkup(...)`: `{ defs, body }` in the 100-unit space, to compose.
+- `GLYPHS`, `GLYPH_NAMES`, `glyphOf`, `isGlyphName`; `LAYOUTS`, `layoutFor`, `placeGlyph`,
+  `strokeWeightFor`.
+- `PROGRAMS`, `resolveProgram(declaration, registry?)`, `assertValidRegistry(registry)`.
+- `ProgramIdentityError` with `code`.
+- `/react`: `<ProgramLogo glyph="car" size={32} label="…" className="…" />` renders the same
+  SVG with ids unique on the page.
+- `/node`: `buildProgramIdentity({ program, out })`, `runCli`, `renderPng`, `ico`, `icns`,
+  `macIconSvg`, `downloadImageSvg`.
+
+## Glyphs
+
+| Program (id)        | Glyph       |
+| ------------------- | ----------- |
+| `oto-servis`        | `car`       |
+| `lastik-oteli`      | `tire`      |
+| `teknik-servis`     | `wrench`    |
+| `telefon-tamiri`    | `phone`     |
+| `beyaz-esya-servis` | `washer`    |
+| `kombi-servis`      | `flame`     |
+| `klima-servis`      | `snowflake` |
+
+A new glyph is drawn on the 24 grid in the one stroke system (outlines, round caps and joins,
+2.5 corner radius, a dot is `h.01`), with its drawn bounds; a test checks the bounds against
+resvg. A new program is added to `PROGRAMS` under its id.
+
+## Contributing
+
+`npm run verify`: lint, architecture, typecheck, tests with 100 % coverage (golden SVGs in
+`__tests__/shared/__golden__`), build, build checks, size budgets, publint, attw, smoke test.
+
+## Releasing
+
+Bump the version and add a CHANGELOG section; a push to `master` publishes (`publish.yml`).
+
+## License
+
+MIT. The bundled Archivo font is under the SIL Open Font License 1.1 (`build/fonts/OFL-Archivo.txt`).

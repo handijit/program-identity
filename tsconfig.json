@@ -1,0 +1,17 @@
+{
+  "extends": "@handijitcom/config/tsconfig/library.json",
+  "compilerOptions": {
+    // Node 24 (the engines floor), Electron's processes and every evergreen browser run ES2023.
+    "target": "ES2023",
+    // The react entry draws into a page; the node entry and the bin run on Node.
+    "lib": ["ES2023", "DOM"],
+    "types": ["node"],
+    "jsx": "react-jsx",
+    // One entry reaches another by the published name (section 21), never by a relative path;
+    // in the source tree that name points at the entry's barrel. The build keeps it external.
+    "paths": {
+      "@handijitcom/program-identity": ["./lib/index.ts"],
+      "@handijitcom/program-identity/*": ["./lib/*.ts"]
+    }
+  }
+}
