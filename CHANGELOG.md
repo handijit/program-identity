@@ -6,6 +6,14 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `GLYPHS_BY_ENGINE` and `PROGRAMS_BY_ENGINE`. The glyphs now live in one file per engine, and the
+  registry is generated from program-docs (`npm run sync:programs`). A program is registered once
+  its glyph is drawn.
+- Tooling for drawing glyphs: `npm run glyphs` (bounds from the path), `npm run sheet` (contact
+  sheet) and `lib/shared/glyphs/STYLE.md`.
+
 ## [1.1.0] - 2026-12-13
 
 ### Added

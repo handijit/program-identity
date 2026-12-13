@@ -1,21 +1,24 @@
 import { describe, expect, test } from "vitest";
 
-import { assertValidRegistry, PROGRAMS, resolveProgram } from "../../lib/index";
+import {
+  assertValidRegistry,
+  PROGRAMS,
+  PROGRAMS_BY_ENGINE,
+  resolveProgram,
+} from "../../lib/index";
 
 const code = (code: string): unknown => expect.objectContaining({ code });
 
 describe("registry", () => {
   test("the registered programs are valid: keyed by their ids, one glyph each", () => {
     expect(() => assertValidRegistry(PROGRAMS)).not.toThrow();
-    expect(Object.keys(PROGRAMS)).toEqual([
-      "oto-servis",
-      "lastik-oteli",
-      "teknik-servis",
-      "telefon-tamiri",
-      "beyaz-esya-servis",
-      "kombi-servis",
-      "klima-servis",
-    ]);
+    for (const id of ["oto-servis", "lastik-oteli", "klima-servis"])
+      expect(PROGRAMS).toHaveProperty([id]);
+    const ids = Object.values(PROGRAMS_BY_ENGINE).flatMap((programs) =>
+      Object.keys(programs)
+    );
+    expect(ids.length).toBe(new Set(ids).size);
+    expect(ids.length).toBe(Object.keys(PROGRAMS).length);
   });
 
   test("refuses two programs sharing a glyph", () => {

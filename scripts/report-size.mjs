@@ -6,7 +6,9 @@ import { brotliCompressSync, gzipSync } from "node:zlib";
 // 15 % above the measured size: enough to catch another entry bundled in by a relative import or
 // a peer copied into the build.
 const BUDGETS = {
-  "build/index.mjs": 7_000,
+  // Sized for the whole library while the glyphs are drawn (264 paths and program names, about
+  // 25 kB gzip expected); tighten to about 15 % above the measured size once they are all in.
+  "build/index.mjs": 40_000,
   "build/react.mjs": 500,
   "build/node.mjs": 5_000,
 };

@@ -6,6 +6,7 @@ export {
 } from "./shared/errors";
 export {
   GLYPHS,
+  GLYPHS_BY_ENGINE,
   GLYPH_NAMES,
   glyphOf,
   isGlyphName,
@@ -35,6 +36,7 @@ export {
 } from "./shared/names";
 export {
   PROGRAMS,
+  PROGRAMS_BY_ENGINE,
   assertValidRegistry,
   resolveProgram,
   type ProgramDeclaration,

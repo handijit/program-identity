@@ -102,9 +102,18 @@ programLogoSvg({
 | `kombi-servis`      | `flame`     |
 | `klima-servis`      | `snowflake` |
 
-A new glyph is drawn on the 24 grid in the one stroke system (outlines, round caps and joins,
-2.5 corner radius, a dot is `h.01`), with its drawn bounds; a test checks the bounds against
-resvg. A new program is added to `PROGRAMS` under its id.
+These are the service engine's programs. Every program in program-docs gets its own glyph. The glyphs
+live in one file per engine (`lib/shared/glyphs/<engine>.ts`), drawn by the rules of
+[`STYLE.md`](./lib/shared/glyphs/STYLE.md). The drawer writes only `d`:
+
+```sh
+npm run glyphs -- <engine>        # fill the bounds, register the engine's drawn programs
+npm run sheet -- <engine> <dir>   # contact sheet: 160, 32, 16 px per glyph
+npm run sync:programs             # regenerate lib/shared/programs/* from program-docs/programlar/*.json
+```
+
+The registry (`PROGRAMS`, `PROGRAMS_BY_ENGINE`) is generated from program-docs. A program is
+registered once its glyph is drawn. Until then `npm run glyphs -- <engine>` prints it as pending.
 
 ## Contributing
 

@@ -1,6 +1,7 @@
 import { ProgramIdentityError } from "./errors";
 import { glyphOf, type GlyphName } from "./glyphs";
 import { displayName, programId } from "./names";
+import { PROGRAMS as ALL_PROGRAMS } from "./programs/all";
 
 /** A registered program: its full name as in program-docs and its pictogram. */
 export type ProgramEntry = { readonly name: string; readonly glyph: GlyphName };
@@ -20,21 +21,11 @@ export type ProgramIdentity = {
 };
 
 /**
- * Every Han Dijit desktop program with its pictogram; two programs never share one (D35). The
- * service engine's programs (engine-service-and-work-order-doc.md section 1.1).
+ * Every Han Dijit desktop program whose glyph is drawn, by id; two programs never share a glyph
+ * (D35). Generated from program-docs/programlar/*.json by scripts/sync-programs.mjs.
  */
-export const PROGRAMS: ProgramRegistry = {
-  "oto-servis": { name: "Oto Servis Takip Programı", glyph: "car" },
-  "lastik-oteli": { name: "Lastik Oteli Takip Programı", glyph: "tire" },
-  "teknik-servis": { name: "Teknik Servis Takip Programı", glyph: "wrench" },
-  "telefon-tamiri": { name: "Telefon Tamiri Takip Programı", glyph: "phone" },
-  "beyaz-esya-servis": {
-    name: "Beyaz Eşya Servis Takip Programı",
-    glyph: "washer",
-  },
-  "kombi-servis": { name: "Kombi Servis Takip Programı", glyph: "flame" },
-  "klima-servis": { name: "Klima Servis Takip Programı", glyph: "snowflake" },
-};
+export const PROGRAMS: ProgramRegistry = ALL_PROGRAMS;
+export { PROGRAMS_BY_ENGINE } from "./programs/all";
 
 /**
  * Checks a registry: every key is its program's id, every glyph is in the library, and no two
