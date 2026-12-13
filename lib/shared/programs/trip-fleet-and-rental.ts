@@ -3,6 +3,26 @@
 // A program is listed once its glyph is drawn in ../glyphs/trip-fleet-and-rental.ts.
 import type { GlyphName } from "../glyphs";
 
-export const tripFleetAndRentalPrograms = {} as const satisfies Readonly<
+export const tripFleetAndRentalPrograms = {
+  "uluslararasi-nakliye": {
+    name: "Uluslararası Nakliye Takip Programı",
+    glyph: "globe-semi-truck",
+  },
+  "arac-kiralama-otomasyon": {
+    name: "Araç Kiralama Otomasyon Programı",
+    glyph: "car-key-rental-tag",
+  },
+  "motosiklet-bayi": {
+    name: "Motosiklet Bayi Programı",
+    glyph: "motorcycle-side",
+  },
+  "oto-galeri": { name: "Oto Galeri Takip Programı", glyph: "car-price-tag" },
+  "tup-bayi": { name: "Tüp Bayi Programı", glyph: "lpg-gas-cylinder" },
+  "su-bayi": { name: "Su Bayi Programı", glyph: "water-carboy" },
+  "rota-optimizasyonu": {
+    name: "Rota Optimizasyonu Yazılımı",
+    glyph: "route-pins-path",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

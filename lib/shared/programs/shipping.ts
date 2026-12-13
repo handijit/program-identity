@@ -3,6 +3,11 @@
 // A program is listed once its glyph is drawn in ../glyphs/shipping.ts.
 import type { GlyphName } from "../glyphs";
 
-export const shippingPrograms = {} as const satisfies Readonly<
+export const shippingPrograms = {
+  "kargo-entegrasyon": {
+    name: "Kargo Entegrasyon Programı",
+    glyph: "parcel-shipping-label",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

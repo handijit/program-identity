@@ -3,6 +3,20 @@
 // A program is listed once its glyph is drawn in ../glyphs/restaurant.ts.
 import type { GlyphName } from "../glyphs";
 
-export const restaurantPrograms = {} as const satisfies Readonly<
+export const restaurantPrograms = {
+  "restoran-adisyon": {
+    name: "Restoran Adisyon Programı",
+    glyph: "restaurant-cloche",
+  },
+  "kafe-adisyon": { name: "Kafe Adisyon Programı", glyph: "latte-cup-saucer" },
+  "fast-food-adisyon": {
+    name: "Fast Food Adisyon Programı",
+    glyph: "burger-and-fries",
+  },
+  "catering-yonetim": {
+    name: "Catering Yönetim Yazılımı",
+    glyph: "chafing-dish",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

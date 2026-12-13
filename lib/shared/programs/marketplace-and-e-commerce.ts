@@ -3,6 +3,31 @@
 // A program is listed once its glyph is drawn in ../glyphs/marketplace-and-e-commerce.ts.
 import type { GlyphName } from "../glyphs";
 
-export const marketplaceAndECommercePrograms = {} as const satisfies Readonly<
+export const marketplaceAndECommercePrograms = {
+  "pazaryeri-entegrasyon": {
+    name: "Pazaryeri Entegrasyon Programı",
+    glyph: "marketplace-storefront-sync",
+  },
+  "e-ticaret-entegrasyon": {
+    name: "E-Ticaret Entegrasyon Programı",
+    glyph: "online-cart-sync",
+  },
+  "pazaryeri-hakedis-mutabakat": {
+    name: "Pazaryeri Hakediş Mutabakat Programı",
+    glyph: "settlement-ledger-check",
+  },
+  "pazaryeri-toplu-urun-yukleme": {
+    name: "Pazaryeri Toplu Ürün Yükleme Programı",
+    glyph: "bulk-product-upload",
+  },
+  "iade-yonetim": {
+    name: "İade Yönetim Sistemi",
+    glyph: "return-parcel-arrow",
+  },
+  "e-ticaret-depo-yonetim": {
+    name: "E-Ticaret Depo Yönetim Yazılımı",
+    glyph: "warehouse-rack-parcel",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

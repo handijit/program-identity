@@ -3,6 +3,22 @@
 // A program is listed once its glyph is drawn in ../glyphs/device-integration.ts.
 import type { GlyphName } from "../glyphs";
 
-export const deviceIntegrationPrograms = {} as const satisfies Readonly<
+export const deviceIntegrationPrograms = {
+  kantar: { name: "Kantar Programı", glyph: "truck-weighbridge" },
+  "barkodlu-terazi": {
+    name: "Barkodlu Terazi Programı",
+    glyph: "barcode-scale",
+  },
+  "osb-sayac-okuma-ve-faturalama": {
+    name: "OSB Sayaç Okuma ve Faturalama Yazılımı",
+    glyph: "utility-meter-factory",
+  },
+  siramatik: { name: "Sıramatik Sistemi", glyph: "queue-ticket-number" },
+  "nobetci-eczane-ekrani": {
+    name: "Nöbetçi Eczane Ekranı",
+    glyph: "pharmacy-duty-screen",
+  },
+  "5651-log": { name: "5651 Log Programı", glyph: "log-chain-shield" },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

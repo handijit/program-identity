@@ -3,6 +3,22 @@
 // A program is listed once its glyph is drawn in ../glyphs/agriculture.ts.
 import type { GlyphName } from "../glyphs";
 
-export const agriculturePrograms = {} as const satisfies Readonly<
+export const agriculturePrograms = {
+  "ciftlik-yonetim": {
+    name: "Çiftlik Yönetim Yazılımı",
+    glyph: "farm-tractor",
+  },
+  "findik-yonetim": { name: "Fındık Yönetim Yazılımı", glyph: "hazelnut" },
+  "hal-komisyoncu": {
+    name: "Hal Komisyoncu Programı",
+    glyph: "produce-crate-stack",
+  },
+  "hayvancilik-suru": {
+    name: "Hayvancılık Sürü Takip Programı",
+    glyph: "cow-ear-tag",
+  },
+  kurban: { name: "Kurban Takip Programı", glyph: "ram-horns" },
+  sera: { name: "Sera Takip Programı", glyph: "greenhouse" },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

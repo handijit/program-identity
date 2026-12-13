@@ -3,6 +3,19 @@
 // A program is listed once its glyph is drawn in ../glyphs/exam-tools.ts.
 import type { GlyphName } from "../glyphs";
 
-export const examToolsPrograms = {} as const satisfies Readonly<
+export const examToolsPrograms = {
+  "deneme-sinavi-analiz": {
+    name: "Deneme Sınavı Analiz Programı",
+    glyph: "exam-score-trend",
+  },
+  "optik-form-okuma": {
+    name: "Optik Form Okuma Yazılımı",
+    glyph: "optical-bubble-sheet",
+  },
+  "soru-bankasi": {
+    name: "Soru Bankası Yazılımı",
+    glyph: "question-card-stack",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

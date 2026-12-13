@@ -3,6 +3,29 @@
 // A program is listed once its glyph is drawn in ../glyphs/specialty-retail.ts.
 import type { GlyphName } from "../glyphs";
 
-export const specialtyRetailPrograms = {} as const satisfies Readonly<
+export const specialtyRetailPrograms = {
+  "geri-donusum": {
+    name: "Geri Dönüşüm Takip Programı",
+    glyph: "recycling-bale",
+  },
+  "cicekci-yonetim": {
+    name: "Çiçekçi Yönetim Yazılımı",
+    glyph: "flower-bouquet",
+  },
+  kuyumcu: { name: "Kuyumcu Programı", glyph: "gold-ring-gem" },
+  "market-otomasyon": {
+    name: "Market Otomasyon Programı",
+    glyph: "grocery-cart",
+  },
+  "otomat-yonetim": {
+    name: "Otomat Yönetim Yazılımı",
+    glyph: "vending-machine",
+  },
+  perdeci: { name: "Perdeci Programı", glyph: "window-curtain" },
+  "eczane-otomasyon": {
+    name: "Eczane Otomasyon Programı",
+    glyph: "medicine-box-capsule",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

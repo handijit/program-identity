@@ -3,6 +3,13 @@
 // A program is listed once its glyph is drawn in ../glyphs/business-intelligence.ts.
 import type { GlyphName } from "../glyphs";
 
-export const businessIntelligencePrograms = {} as const satisfies Readonly<
+export const businessIntelligencePrograms = {
+  "excel-dashboard": {
+    name: "Excel Dashboard",
+    glyph: "spreadsheet-dashboard",
+  },
+  kpi: { name: "KPI Takip Sistemi", glyph: "kpi-gauge" },
+  "bi-dashboard": { name: "BI Dashboard", glyph: "bi-panel-grid" },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

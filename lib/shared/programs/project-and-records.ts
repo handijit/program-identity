@@ -3,6 +3,30 @@
 // A program is listed once its glyph is drawn in ../glyphs/project-and-records.ts.
 import type { GlyphName } from "../glyphs";
 
-export const projectAndRecordsPrograms = {} as const satisfies Readonly<
+export const projectAndRecordsPrograms = {
+  "proje-yonetim": {
+    name: "Proje Yönetim Yazılımı",
+    glyph: "milestone-flag-timeline",
+  },
+  "ar-ge-proje": {
+    name: "Ar-Ge Proje Takip Yazılımı",
+    glyph: "lab-flask-lightbulb",
+  },
+  "dokuman-yonetim": {
+    name: "Doküman Yönetim Sistemi",
+    glyph: "document-version-stack",
+  },
+  "dijital-arsiv": { name: "Dijital Arşiv Sistemi", glyph: "archive-drawer" },
+  evrak: { name: "Evrak Takip Programı", glyph: "registry-stamp-envelope" },
+  hakedis: { name: "Hakediş Yazılımı", glyph: "progress-billing-crane" },
+  "metraj-ve-kesif": {
+    name: "Metraj ve Keşif Yazılımı",
+    glyph: "blueprint-tape-measure",
+  },
+  "katilimci-kayit-ve-yaka-karti": {
+    name: "Katılımcı Kayıt ve Yaka Kartı Sistemi",
+    glyph: "conference-lanyard-badge",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

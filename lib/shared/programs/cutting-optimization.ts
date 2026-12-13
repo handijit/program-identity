@@ -3,6 +3,18 @@
 // A program is listed once its glyph is drawn in ../glyphs/cutting-optimization.ts.
 import type { GlyphName } from "../glyphs";
 
-export const cuttingOptimizationPrograms = {} as const satisfies Readonly<
+export const cuttingOptimizationPrograms = {
+  "kesim-optimizasyonu": {
+    name: "Kesim Optimizasyonu Yazılımı",
+    glyph: "cut-plan-sheet",
+  },
+  "sac-nesting": { name: "Sac Nesting Yazılımı", glyph: "laser-cut-nest" },
+  "cam-kesim": { name: "Cam Kesim Programı", glyph: "glass-cutter-wheel" },
+  "mdf-ve-panel-kesim": {
+    name: "MDF ve Panel Kesim Programı",
+    glyph: "panel-saw",
+  },
+  "profil-kesim": { name: "Profil Kesim Programı", glyph: "mitre-cut-profile" },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;
