@@ -3,6 +3,53 @@
 // A program is listed once its glyph is drawn in ../glyphs/practice-management.ts.
 import type { GlyphName } from "../glyphs";
 
-export const practiceManagementPrograms = {} as const satisfies Readonly<
+export const practiceManagementPrograms = {
+  hasta: { name: "Hasta Takip Programı", glyph: "patient-chart-stethoscope" },
+  "dis-klinigi-hasta": {
+    name: "Diş Kliniği Hasta Takip Programı",
+    glyph: "tooth-molar",
+  },
+  "estetik-klinik-hasta": {
+    name: "Estetik Klinik Hasta Takip Programı",
+    glyph: "aesthetic-face-contour",
+  },
+  "isitme-cihazi-merkezi": {
+    name: "İşitme Cihazı Merkezi CRM Yazılımı",
+    glyph: "hearing-aid-ear",
+  },
+  "poliklinik-otomasyon": {
+    name: "Poliklinik Otomasyon Programı",
+    glyph: "polyclinic-building-cross",
+  },
+  "sac-ekimi-klinigi-hasta": {
+    name: "Saç Ekimi Kliniği Hasta Takip Programı",
+    glyph: "hair-follicle-graft",
+  },
+  "saglik-turizmi-yonetim": {
+    name: "Sağlık Turizmi Yönetim Yazılımı",
+    glyph: "medical-travel-plane",
+  },
+  kocluk: { name: "Koçluk Takip Programı", glyph: "coaching-target-arrow" },
+  "rehabilitasyon-merkezi-otomasyon": {
+    name: "Rehabilitasyon Merkezi Otomasyon Programı",
+    glyph: "special-education-puzzle",
+  },
+  "veteriner-klinigi-hasta": {
+    name: "Veteriner Kliniği Hasta Takip Programı",
+    glyph: "veterinary-paw-cross",
+  },
+  "diyetisyen-danisan": {
+    name: "Diyetisyen Danışan Takip Programı",
+    glyph: "diet-apple-tape",
+  },
+  "fizik-tedavi-merkezi-hasta": {
+    name: "Fizik Tedavi Merkezi Hasta Takip Programı",
+    glyph: "physio-knee-joint",
+  },
+  "psikolog-danisan": {
+    name: "Psikolog Danışan Takip Programı",
+    glyph: "therapy-armchair",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

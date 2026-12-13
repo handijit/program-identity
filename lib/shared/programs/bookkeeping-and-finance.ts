@@ -3,6 +3,56 @@
 // A program is listed once its glyph is drawn in ../glyphs/bookkeeping-and-finance.ts.
 import type { GlyphName } from "../glyphs";
 
-export const bookkeepingAndFinancePrograms = {} as const satisfies Readonly<
+export const bookkeepingAndFinancePrograms = {
+  "on-muhasebe": { name: "Ön Muhasebe Programı", glyph: "ledger-coins" },
+  "fatura-kesme": { name: "Fatura Kesme Programı", glyph: "invoice-stamp" },
+  "cari-hesap": {
+    name: "Cari Hesap Takip Programı",
+    glyph: "debt-ledger-person",
+  },
+  "cek-senet": { name: "Çek Senet Takip Programı", glyph: "cheque-promissory" },
+  vade: { name: "Vade Takip Programı", glyph: "due-date-calendar" },
+  "nakit-akis": { name: "Nakit Akış Programı", glyph: "cash-flow-arrows" },
+  "pos-mutabakat": {
+    name: "POS Mutabakat Programı",
+    glyph: "pos-terminal-check",
+  },
+  "taksitli-satis": {
+    name: "Taksitli Satış Takip Programı",
+    glyph: "installment-steps",
+  },
+  "teklif-hazirlama": {
+    name: "Teklif Hazırlama Programı",
+    glyph: "quote-proposal",
+  },
+  "masraf-yonetim": {
+    name: "Masraf Yönetim Sistemi",
+    glyph: "expense-receipt-wallet",
+  },
+  "butce-yonetim": {
+    name: "Bütçe Yönetim Sistemi",
+    glyph: "budget-pie-target",
+  },
+  "satis-prim-hesaplama": {
+    name: "Satış Prim Hesaplama Programı",
+    glyph: "commission-medal",
+  },
+  "imalat-muhasebe": {
+    name: "İmalat Muhasebe Programı",
+    glyph: "factory-cost-gear",
+  },
+  "dis-ticaret": {
+    name: "Dış Ticaret Programı",
+    glyph: "export-container-globe",
+  },
+  "sozlesme-yonetim": {
+    name: "Sözleşme Yönetim Sistemi",
+    glyph: "contract-signature",
+  },
+  "tedarikci-degerlendirme": {
+    name: "Tedarikçi Değerlendirme Programı",
+    glyph: "supplier-scorecard",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

@@ -3,6 +3,40 @@
 // A program is listed once its glyph is drawn in ../glyphs/workforce-and-hr.ts.
 import type { GlyphName } from "../glyphs";
 
-export const workforceAndHrPrograms = {} as const satisfies Readonly<
+export const workforceAndHrPrograms = {
+  "qr-kodlu-gecis": { name: "QR Kodlu Geçiş Sistemi", glyph: "qr-turnstile" },
+  "yemekhane-kart": { name: "Yemekhane Kart Sistemi", glyph: "meal-tray-card" },
+  "kartli-pdks": {
+    name: "Kartlı PDKS Sistemi",
+    glyph: "proximity-card-reader",
+  },
+  okr: { name: "OKR Yazılımı", glyph: "target-key-result" },
+  ik: { name: "İK Yazılımı", glyph: "org-chart-person" },
+  "nobet-cizelgesi": {
+    name: "Nöbet Çizelgesi Programı",
+    glyph: "duty-roster-moon",
+  },
+  izin: { name: "İzin Takip Programı", glyph: "leave-calendar-sun" },
+  "vardiya-planlama": {
+    name: "Vardiya Planlama Programı",
+    glyph: "shift-rotation-clock",
+  },
+  "qr-kodlu-pdks": { name: "QR Kodlu PDKS Sistemi", glyph: "phone-scan-qr" },
+  "ziyaretci-yonetim": {
+    name: "Ziyaretçi Yönetim Sistemi",
+    glyph: "visitor-badge-lanyard",
+  },
+  "parmak-izli-pdks": {
+    name: "Parmak İzli PDKS Sistemi",
+    glyph: "fingerprint-reader",
+  },
+  "bekci-tur-kontrol": {
+    name: "Bekçi Tur Kontrol Sistemi",
+    glyph: "patrol-checkpoint-tag",
+  },
+  "e-ozluk": { name: "e-Özlük Sistemi", glyph: "personnel-folder-stack" },
+  bordro: { name: "Bordro Programı", glyph: "payslip-stack" },
+  puantaj: { name: "Puantaj Programı", glyph: "timesheet-grid-clock" },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

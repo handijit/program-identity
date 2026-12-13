@@ -3,6 +3,32 @@
 // A program is listed once its glyph is drawn in ../glyphs/sales-crm.ts.
 import type { GlyphName } from "../glyphs";
 
-export const salesCrmPrograms = {} as const satisfies Readonly<
+export const salesCrmPrograms = {
+  "kampanya-yonetim": {
+    name: "Kampanya Yönetim Sistemi",
+    glyph: "coupon-megaphone",
+  },
+  crm: { name: "CRM Yazılımı", glyph: "handshake-funnel" },
+  "beyaz-esya-bayi": {
+    name: "Beyaz Eşya Bayi CRM Yazılımı",
+    glyph: "washing-machine-tag",
+  },
+  "tarim-makineleri": {
+    name: "Tarım Makineleri CRM Yazılımı",
+    glyph: "tractor-side",
+  },
+  ambalaj: { name: "Ambalaj CRM Yazılımı", glyph: "cardboard-box-spec" },
+  "makine-imalat": {
+    name: "Makine İmalat CRM Yazılımı",
+    glyph: "industrial-press",
+  },
+  "metal-isleme": { name: "Metal İşleme CRM Yazılımı", glyph: "lathe-chuck" },
+  "otomotiv-yan-sanayi": {
+    name: "Otomotiv Yan Sanayi CRM Yazılımı",
+    glyph: "engine-piston",
+  },
+  plastik: { name: "Plastik CRM Yazılımı", glyph: "injection-mold-pellets" },
+  tekstil: { name: "Tekstil CRM Yazılımı", glyph: "fabric-roll-swatch" },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;
