@@ -3,6 +3,71 @@
 // A program is listed once its glyph is drawn in ../glyphs/membership-courses-and-dues.ts.
 import type { GlyphName } from "../glyphs";
 
-export const membershipCoursesAndDuesPrograms = {} as const satisfies Readonly<
+export const membershipCoursesAndDuesPrograms = {
+  "ogrenci-yoklama": {
+    name: "Öğrenci Yoklama Sistemi",
+    glyph: "roll-call-clipboard",
+  },
+  "kurs-otomasyon": {
+    name: "Kurs Otomasyon Programı",
+    glyph: "course-chalkboard",
+  },
+  "anaokulu-yonetim": {
+    name: "Anaokulu Yönetim Yazılımı",
+    glyph: "abc-toy-blocks",
+  },
+  "dershane-otomasyon": {
+    name: "Dershane Otomasyon Programı",
+    glyph: "optical-answer-sheet",
+  },
+  "dil-kursu-otomasyon": {
+    name: "Dil Kursu Otomasyon Programı",
+    glyph: "language-speech-bubbles",
+  },
+  "etut-merkezi-otomasyon": {
+    name: "Etüt Merkezi Otomasyon Programı",
+    glyph: "homework-notebook-pencil",
+  },
+  "muzik-kursu-otomasyon": {
+    name: "Müzik Kursu Otomasyon Programı",
+    glyph: "treble-clef-note",
+  },
+  "ogrenci-yurdu-otomasyon": {
+    name: "Öğrenci Yurdu Otomasyon Programı",
+    glyph: "dormitory-bunk-bed",
+  },
+  "avm-yonetim": {
+    name: "AVM Yönetim Yazılımı",
+    glyph: "shopping-mall-storefronts",
+  },
+  "site-yonetim": {
+    name: "Site Yönetim Programı",
+    glyph: "apartment-complex-gate",
+  },
+  "cami-dernegi-yonetim": {
+    name: "Cami Derneği Yönetim Yazılımı",
+    glyph: "mosque-dome-minaret",
+  },
+  "sendika-uye": {
+    name: "Sendika Üye Takip Programı",
+    glyph: "union-joined-hands",
+  },
+  "dernek-uye": {
+    name: "Dernek Üye Takip Programı",
+    glyph: "association-member-card",
+  },
+  "futbol-okulu-ogrenci": {
+    name: "Futbol Okulu Öğrenci Takip Programı",
+    glyph: "football-training-cone",
+  },
+  "spor-kulubu-yonetim": {
+    name: "Spor Kulübü Yönetim Yazılımı",
+    glyph: "sports-club-crest",
+  },
+  "gonullu-yonetim": {
+    name: "Gönüllü Yönetim Sistemi",
+    glyph: "volunteer-heart-hand",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

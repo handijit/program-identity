@@ -3,6 +3,90 @@
 // A program is listed once its glyph is drawn in ../glyphs/case-management.ts.
 import type { GlyphName } from "../glyphs";
 
-export const caseManagementPrograms = {} as const satisfies Readonly<
+export const caseManagementPrograms = {
+  icra: { name: "İcra Takip Programı", glyph: "gavel-folder" },
+  "elektrik-taahhut-proje": {
+    name: "Elektrik Taahhüt Proje Takip Programı",
+    glyph: "electric-panel-bolt",
+  },
+  "gunes-enerjisi-proje": {
+    name: "Güneş Enerjisi Proje Takip Programı",
+    glyph: "solar-panel-sun",
+  },
+  "dugun-organizasyon": {
+    name: "Düğün Organizasyon CRM Yazılımı",
+    glyph: "wedding-rings",
+  },
+  "kongre-organizasyon": {
+    name: "Kongre Organizasyon CRM Yazılımı",
+    glyph: "congress-podium",
+  },
+  "sigorta-acentesi": {
+    name: "Sigorta Acentesi Programı",
+    glyph: "insurance-umbrella-shield",
+  },
+  "yatirim-danismanligi": {
+    name: "Yatırım Danışmanlığı CRM Yazılımı",
+    glyph: "investment-growth-coin",
+  },
+  "ic-mimarlik": { name: "İç Mimarlık CRM Yazılımı", glyph: "armchair-lamp" },
+  "insaat-proje": { name: "İnşaat Proje Takip Programı", glyph: "tower-crane" },
+  "konut-projesi": {
+    name: "Konut Projesi CRM Yazılımı",
+    glyph: "apartment-blocks",
+  },
+  "mimarlik-proje-yonetim": {
+    name: "Mimarlık Proje Yönetim Yazılımı",
+    glyph: "architect-compass-plan",
+  },
+  "tadilat-ve-dekorasyon": {
+    name: "Tadilat ve Dekorasyon CRM Yazılımı",
+    glyph: "paint-roller",
+  },
+  "gumruk-musavirligi": {
+    name: "Gümrük Müşavirliği Takip Programı",
+    glyph: "customs-gate",
+  },
+  "danismanlik-sirketi": {
+    name: "Danışmanlık Şirketi CRM Yazılımı",
+    glyph: "consulting-briefcase",
+  },
+  "insan-kaynaklari-ajansi-aday": {
+    name: "İnsan Kaynakları Ajansı Aday Takip Sistemi",
+    glyph: "candidate-pipeline",
+  },
+  "reklam-ajansi-proje-yonetim": {
+    name: "Reklam Ajansı Proje Yönetim Yazılımı",
+    glyph: "ad-billboard",
+  },
+  "vize-danismanligi": {
+    name: "Vize Danışmanlığı CRM Yazılımı",
+    glyph: "passport-visa-stamp",
+  },
+  "yurt-disi-egitim-danismanligi": {
+    name: "Yurt Dışı Eğitim Danışmanlığı CRM Yazılımı",
+    glyph: "graduation-cap-globe",
+  },
+  "doviz-burosu": {
+    name: "Döviz Bürosu Takip Programı",
+    glyph: "currency-exchange",
+  },
+  "gayrimenkul-degerleme": {
+    name: "Gayrimenkul Değerleme Yazılımı",
+    glyph: "house-valuation-tag",
+  },
+  "yapi-denetim": {
+    name: "Yapı Denetim Takip Programı",
+    glyph: "hardhat-clipboard",
+  },
+  "arabuluculuk-dosya": {
+    name: "Arabuluculuk Dosya Takip Programı",
+    glyph: "mediation-table",
+  },
+  "marka-ve-patent-vekili": {
+    name: "Marka ve Patent Vekili Takip Programı",
+    glyph: "trademark-ribbon",
+  },
+} as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;
