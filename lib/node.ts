@@ -4,6 +4,7 @@ export {
   ICO_SIZES,
   PNG_SIZES,
   SVG_SIZES,
+  TRAY_ICO_SIZES,
   type BuildOptions,
   type BuildResult,
 } from "./node/build";

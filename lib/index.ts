@@ -43,4 +43,5 @@ export {
   type ProgramRegistry,
 } from "./shared/registry";
 export { PROGRAM_IDENTITY_TEXTS } from "./shared/texts";
+export { TRAY_LAYOUT, traySvg, type TraySvgOptions } from "./shared/tray";
 export { escapeXml } from "./shared/xml";

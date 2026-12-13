@@ -68,7 +68,7 @@ describe("handijit-program-identity build", () => {
     expect(p.run("build", "--out", "icons")).toBe(0);
     const dir = join(p.cwd, "icons");
     expect(p.out).toEqual([
-      `Han Dijit Oto Servis (oto-servis, car): 18 files in ${dir}`,
+      `Han Dijit Oto Servis (oto-servis, car): 21 files in ${dir}`,
     ]);
     const read = (file: string): Buffer => readFileSync(join(dir, file));
 

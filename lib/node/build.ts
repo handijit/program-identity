@@ -5,6 +5,7 @@ import {
   programLogoSvg,
   PROGRAM_IDENTITY_TEXTS,
   resolveProgram,
+  traySvg,
   type ProgramDeclaration,
   type ProgramIdentity,
   type ProgramRegistry,
@@ -21,6 +22,8 @@ export const PNG_SIZES: readonly number[] = [
 export const ICO_SIZES: readonly number[] = [16, 24, 32, 48, 64, 128, 256];
 /** The size each standalone SVG is drawn for: its layout and stroke weight. */
 export const SVG_SIZES = { full: 256, slim: 64, none: 16 } as const;
+/** The Windows tray icon: the tile in its small layouts (a black template vanishes on a dark taskbar). */
+export const TRAY_ICO_SIZES: readonly number[] = [16, 24, 32];
 /** The in-app logo: the full layout, for a splash or about screen; small places use `<ProgramLogo>`. */
 const IN_APP_SIZE = 256;
 
@@ -39,7 +42,9 @@ export type BuildResult = { program: ProgramIdentity; files: string[] };
  * Builds a program's identity set into `out`, every file named by the program's id (D36):
  * `<id>.icns`, `<id>.ico`, `<id>.png` (1024), `png/<id>-<size>.png` (16…1024),
  * `svg/<id>-full|slim|none.svg`, `svg/<id>-logo.svg` (in-app) and
- * `download/<id>-1200x630.png`, `download/<id>-2400x1260.png`.
+ * `download/<id>-1200x630.png`, `download/<id>-2400x1260.png`, and the tray icons:
+ * `tray/<id>Template.png` and `tray/<id>Template@2x.png` (macOS template images, 16 and 32 px)
+ * and `tray/<id>-tray.ico` (Windows, the tile at 16, 24, 32).
  */
 export const buildProgramIdentity = ({
   program: declaration,
@@ -86,6 +91,18 @@ export const buildProgramIdentity = ({
   write(
     `download/${id}-2400x1260.png`,
     renderPng(download, DOWNLOAD_WIDTH * 2)
+  );
+  write(
+    `tray/${id}Template.png`,
+    renderPng(traySvg({ glyph, size: 16, label }))
+  );
+  write(
+    `tray/${id}Template@2x.png`,
+    renderPng(traySvg({ glyph, size: 32, label }))
+  );
+  write(
+    `tray/${id}-tray.ico`,
+    ico(TRAY_ICO_SIZES.map((size) => ({ size, png: png(size) })))
   );
   return { program, files };
 };

@@ -45,14 +45,16 @@ npx handijit-program-identity build            # into ./build
 npx handijit-program-identity build --out icons
 ```
 
-| File                                           | What                                                        |
-| ---------------------------------------------- | ----------------------------------------------------------- |
-| `<id>.icns`                                    | macOS, the tile on Apple's 824/1024 grid, ten PNG entries   |
-| `<id>.ico`                                     | Windows, PNG entries 16…256                                 |
-| `<id>.png`, `png/<id>-<size>.png`              | 1024, and 16, 24, 32, 48, 64, 128, 256, 512, 1024           |
-| `svg/<id>-full.svg`, `-slim.svg`, `-none.svg`  | the three layouts (256, 64, 16 px)                          |
-| `svg/<id>-logo.svg`                            | the in-app logo (full layout, for a splash or about screen) |
-| `download/<id>-1200x630.png`, `-2400x1260.png` | the download page image                                     |
+| File                                                | What                                                                                |
+| --------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| `<id>.icns`                                         | macOS, the tile on Apple's 824/1024 grid, ten PNG entries                           |
+| `<id>.ico`                                          | Windows, PNG entries 16…256                                                         |
+| `<id>.png`, `png/<id>-<size>.png`                   | 1024, and 16, 24, 32, 48, 64, 128, 256, 512, 1024                                   |
+| `svg/<id>-full.svg`, `-slim.svg`, `-none.svg`       | the three layouts (256, 64, 16 px)                                                  |
+| `svg/<id>-logo.svg`                                 | the in-app logo (full layout, for a splash or about screen)                         |
+| `download/<id>-1200x630.png`, `-2400x1260.png`      | the download page image                                                             |
+| `tray/<id>Template.png`, `tray/<id>Template@2x.png` | macOS tray (menu bar): the pictogram alone, pure black on transparent, 16 and 32 px |
+| `tray/<id>-tray.ico`                                | Windows tray: the tile at 16, 24, 32 (a black template vanishes on a dark taskbar)  |
 
 Every pixel size is drawn for itself: its layout and its stroke weight. A refusal exits with 1
 and its code (`GLYPH_TAKEN`, `GLYPH_MISMATCH`, `UNKNOWN_GLYPH`, `INVALID_NAME`, `NO_PROGRAM`).
@@ -77,6 +79,8 @@ programLogoSvg({
 
 - `programLogoSvg({ glyph, size, guides?, label?, idPrefix? })`: a standalone SVG, `role="img"`.
 - `programLogoMarkup(...)`: `{ defs, body }` in the 100-unit space, to compose.
+- `traySvg({ glyph, size, label? })`: the macOS template tray icon on a 16 grid (equal drawn area
+  capped by a 15 × 14 box, centred, stroke 1.5); `TRAY_LAYOUT`.
 - `GLYPHS`, `GLYPH_NAMES`, `glyphOf`, `isGlyphName`; `LAYOUTS`, `layoutFor`, `placeGlyph`,
   `strokeWeightFor`.
 - `PROGRAMS`, `resolveProgram(declaration, registry?)`, `assertValidRegistry(registry)`.
@@ -84,7 +88,7 @@ programLogoSvg({
 - `/react`: `<ProgramLogo glyph="car" size={32} label="…" className="…" />` renders the same
   SVG with ids unique on the page.
 - `/node`: `buildProgramIdentity({ program, out })`, `runCli`, `renderPng`, `ico`, `icns`,
-  `macIconSvg`, `downloadImageSvg`.
+  `macIconSvg`, `downloadImageSvg`, `TRAY_ICO_SIZES`.
 
 ## Glyphs
 

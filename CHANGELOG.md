@@ -6,6 +6,17 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-13
+
+### Added
+
+- The tray icon in the build set, for `@handijitcom/electron`'s `createTray`:
+  `tray/<id>Template.png` and `tray/<id>Template@2x.png` (macOS template images, 16 and 32 px:
+  the pictogram alone in pure black on transparent) and `tray/<id>-tray.ico` (Windows: the tile
+  at 16, 24 and 32 px, since a black template vanishes on a dark taskbar).
+- `traySvg({ glyph, size, label? })` and `TRAY_LAYOUT` (16 grid, equal drawn area 150 capped by a
+  15 × 14 box, centred on 8, stroke 1.5); `TRAY_ICO_SIZES` from `/node`.
+
 ## [1.0.0] - 2026-12-13
 
 ### Added
@@ -22,5 +33,6 @@ All notable changes to this package are documented here. The format follows
   (16…1024), the three layout SVGs, the in-app logo and the download page image (1200×630 and
   2400×1260), rendered with resvg and the bundled Archivo (SIL OFL 1.1).
 
-[Unreleased]: https://github.com/handijit/program-identity/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/handijit/program-identity/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/handijit/program-identity/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/handijit/program-identity/releases/tag/v1.0.0
