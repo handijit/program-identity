@@ -17,10 +17,7 @@ export const maintenancePrograms = {
     name: "Filo Yönetim Yazılımı",
     glyph: "fleet-vehicles-row",
   },
-  "arac-bakim": {
-    name: "Araç Bakım Takip Programı",
-    glyph: "car-maintenance-calendar",
-  },
+  "arac-bakim": { name: "Araç Bakım Takip Programı", glyph: "oil-can" },
   yakit: { name: "Yakıt Takip Programı", glyph: "fuel-pump-nozzle" },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>

@@ -3,7 +3,7 @@
 import type { Glyph } from "../glyph";
 
 export const tripFleetAndRentalGlyphs = {
-  "globe-semi-truck": {
+  "semi-truck": {
     d: "M3 15V6.5a1.5 1.5 0 0 1 1.5-1.5h10v10M16 15V9h2.5l2.5 3.5V15M3 15h1.5M8.5 15h2M14.5 15h2.5M21 15h0M6.5 13.75a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 1 0 0-3.5zM12.5 13.75a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 1 0 0-3.5zM19 13.75a1.75 1.75 0 1 0 0 3.5a1.75 1.75 0 1 0 0-3.5z",
     cx: 12,
     cy: 11.12,
@@ -32,10 +32,10 @@ export const tripFleetAndRentalGlyphs = {
     h: 10.5,
   },
   "lpg-gas-cylinder": {
-    d: "M7 21V10.5A3.5 3.5 0 0 1 10.5 7h3a3.5 3.5 0 0 1 3.5 3.5V21zM9.5 7V3.5h5V7M5.5 21h13M7 13.5h10",
+    d: "M8 9h8a3 3 0 0 1 3 3v6.5a2.5 2.5 0 0 1-2.5 2.5h-9A2.5 2.5 0 0 1 5 18.5V12a3 3 0 0 1 3-3zM9 9V5.5h6V9M12 5.5V3.5M5 14.5h14",
     cx: 12,
     cy: 12.25,
-    w: 13,
+    w: 14,
     h: 17.5,
   },
   "water-carboy": {

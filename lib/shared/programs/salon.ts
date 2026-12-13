@@ -4,10 +4,7 @@
 import type { GlyphName } from "../glyphs";
 
 export const salonPrograms = {
-  "guzellik-merkezi": {
-    name: "Güzellik Merkezi Programı",
-    glyph: "beauty-face-mask",
-  },
+  "guzellik-merkezi": { name: "Güzellik Merkezi Programı", glyph: "lipstick" },
   kuafor: { name: "Kuaför Programı", glyph: "hair-dryer-blow" },
   "lazer-epilasyon-merkezi": {
     name: "Lazer Epilasyon Merkezi Programı",

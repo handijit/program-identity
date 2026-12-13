@@ -38,7 +38,7 @@ export const caseManagementGlyphs = {
     w: 16,
     h: 17,
   },
-  "insurance-umbrella-shield": {
+  umbrella: {
     d: "M3 12a9 8.5 0 0 1 18 0c-1.5-1.3-3-1.3-4.5 0-1.5-1.3-3-1.3-4.5 0-1.5-1.3-3-1.3-4.5 0-1.5-1.3-3-1.3-4.5 0zM12 12v6.5a2 2 0 0 1-4 0",
     cx: 12,
     cy: 12,
@@ -52,12 +52,12 @@ export const caseManagementGlyphs = {
     w: 17.5,
     h: 15.5,
   },
-  "armchair-lamp": {
-    d: "M7 10V6.5A2.5 2.5 0 0 1 9.5 4h5A2.5 2.5 0 0 1 17 6.5V10M4 11.5a2 2 0 0 1 4 0V14h8v-2.5a2 2 0 0 1 4 0V18H4zM6 18v2.5M18 18v2.5",
-    cx: 12,
-    cy: 12.25,
-    w: 16,
-    h: 16.5,
+  "floor-lamp": {
+    d: "M4 21h6M7 21V8.5a5.5 5.5 0 0 1 11 0V9M15 13h6l-1.5-4h-3z",
+    cx: 12.5,
+    cy: 12,
+    w: 17,
+    h: 18,
   },
   "tower-crane": {
     d: "M9 21V3.5M4 7h16.5M4 7 9 3.5l11.5 3.5M17 7v6v1.5a1.5 1.5 0 0 1-3 0M6 21h6",
@@ -87,12 +87,12 @@ export const caseManagementGlyphs = {
     w: 17,
     h: 18,
   },
-  "customs-gate": {
-    d: "M5 7.5h2a1 1 0 0 1 1 1v11.5a1 1 0 0 1 -1 1h-2a1 1 0 0 1 -1 -1v-11.5a1 1 0 0 1 1 -1zM10 7.5h9a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-9a2 2 0 0 1 -2 -2v0a2 2 0 0 1 2 -2zM12.5 11.5l2-4M17 11.5l2-4",
-    cx: 12.5,
-    cy: 14.25,
-    w: 17,
-    h: 13.5,
+  "container-check": {
+    d: "M3 10h11v10H3zM6.5 12.5v5M10.5 12.5v5M14 6.5a3.5 3.5 0 1 0 7 0a3.5 3.5 0 1 0-7 0zM16 6.5l1 1 2-2",
+    cx: 12,
+    cy: 11.5,
+    w: 18,
+    h: 17,
   },
   "consulting-briefcase": {
     d: "M5.5 7h13a2.5 2.5 0 0 1 2.5 2.5v8a2.5 2.5 0 0 1 -2.5 2.5h-13a2.5 2.5 0 0 1 -2.5 -2.5v-8a2.5 2.5 0 0 1 2.5 -2.5zM9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M8 16.5v-2M12 16.5v-5M16 16.5V13",
@@ -101,7 +101,7 @@ export const caseManagementGlyphs = {
     w: 18,
     h: 16,
   },
-  "candidate-pipeline": {
+  "person-check": {
     d: "M9.5 4.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 1 0 0 -7zM3.5 20a6 6 0 0 1 12 0M15 12.5l2 2 4-4",
     cx: 12.25,
     cy: 12.25,
@@ -143,22 +143,22 @@ export const caseManagementGlyphs = {
     w: 16.5,
     h: 15,
   },
-  "hardhat-clipboard": {
-    d: "M3 17h18M5 17v-2a7 7 0 0 1 14 0v2M10 8.3V12M14 8.3V12",
+  "spirit-level": {
+    d: "M5 8.5h14a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM10.25 11h3.5a1 1 0 0 1 0 2h-3.5a1 1 0 0 1 0-2z",
     cx: 12,
-    cy: 12.5,
+    cy: 12,
     w: 18,
-    h: 9,
+    h: 7,
   },
-  "mediation-table": {
+  "balance-scale": {
     d: "M12 4.5V20M8 20h8M6 7h12M6 7l-2.5 6M6 7l2.5 6M3.5 13a2.5 2.5 0 0 0 5 0zM18 7l-2.5 6M18 7l2.5 6M15.5 13a2.5 2.5 0 0 0 5 0z",
     cx: 12,
     cy: 12.25,
     w: 17,
     h: 15.5,
   },
-  "trademark-ribbon": {
-    d: "M12 3a6 6 0 1 0 0 12a6 6 0 1 0 0 -12zM8.5 14l-1.5 7 5-2.5 5 2.5-1.5-7",
+  "patent-lightbulb": {
+    d: "M9 16c0-2-3-3-3-7a6 6 0 0 1 12 0c0 4-3 5-3 7zM9.5 18.5h5M10.5 21h3",
     cx: 12,
     cy: 12,
     w: 12,

@@ -3,7 +3,7 @@
 import type { Glyph } from "../glyph";
 
 export const practiceManagementGlyphs = {
-  "patient-chart-stethoscope": {
+  stethoscope: {
     d: "M5 3.5H4.5v5a5 5 0 0 0 10 0v-5H14M9.5 13.5v1.5a4.5 4.5 0 0 0 9 0v-2.5M18.5 8.5a2 2 0 1 0 0 4a2 2 0 1 0 0 -4z",
     cx: 12.5,
     cy: 11.5,
@@ -17,7 +17,7 @@ export const practiceManagementGlyphs = {
     w: 17,
     h: 17.5,
   },
-  "aesthetic-face-contour": {
+  lips: {
     d: "M3 12c2-3.5 4-5.5 6-5.5 1.2 0 2.2.8 3 1.5.8-.7 1.8-1.5 3-1.5 2 0 4 2 6 5.5-2.5 4.5-5.5 6.5-9 6.5s-6.5-2-9-6.5zM3 12h18",
     cx: 12,
     cy: 12.5,
@@ -80,18 +80,18 @@ export const practiceManagementGlyphs = {
     w: 17,
     h: 17.5,
   },
-  "physio-knee-joint": {
+  bone: {
     d: "M8.62 13.15L13.15 8.62A2.62 2.62 0 1 1 17.2 6.8A2.62 2.62 0 1 1 15.38 10.85L10.85 15.38A2.62 2.62 0 1 1 6.8 17.2A2.62 2.62 0 1 1 8.62 13.15z",
     cx: 12,
     cy: 12,
     w: 16.36,
     h: 16.36,
   },
-  "therapy-armchair": {
-    d: "M5.5 11V6.5A2.5 2.5 0 0 1 8 4h8a2.5 2.5 0 0 1 2.5 2.5V11M5 17.5h14a2 2 0 0 0 2-2V13a2 2 0 0 0-4 0v1.5H7V13a2 2 0 0 0-4 0v2.5a2 2 0 0 0 2 2zM6 17.5V20M18 17.5V20",
+  "therapy-couch": {
+    d: "M3 13.5h12.5l3-4.5a1.5 1.5 0 0 1 2.5 1v5.5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM5 17.5V20M19 17.5V20M3 13.5V11",
     cx: 12,
-    cy: 12,
+    cy: 14.31,
     w: 18,
-    h: 16,
+    h: 11.39,
   },
 } as const satisfies Record<string, Glyph>;

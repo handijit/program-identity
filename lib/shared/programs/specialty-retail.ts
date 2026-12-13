@@ -8,10 +8,7 @@ export const specialtyRetailPrograms = {
     name: "Geri Dönüşüm Takip Programı",
     glyph: "recycling-bale",
   },
-  "cicekci-yonetim": {
-    name: "Çiçekçi Yönetim Yazılımı",
-    glyph: "flower-bouquet",
-  },
+  "cicekci-yonetim": { name: "Çiçekçi Yönetim Yazılımı", glyph: "tulip" },
   kuyumcu: { name: "Kuyumcu Programı", glyph: "gold-ring-gem" },
   "market-otomasyon": {
     name: "Market Otomasyon Programı",

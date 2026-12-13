@@ -4,7 +4,7 @@
 import type { GlyphName } from "../glyphs";
 
 export const aiToolsPrograms = {
-  "cv-tarama": { name: "CV Tarama Yazılımı", glyph: "cv-magnifier" },
+  "cv-tarama": { name: "CV Tarama Yazılımı", glyph: "resume-page" },
   "arac-ruhsati-okuma": {
     name: "Araç Ruhsatı Okuma",
     glyph: "vehicle-registration-card",
@@ -24,7 +24,7 @@ export const aiToolsPrograms = {
   },
   "metin-siniflandirma": {
     name: "Metin Sınıflandırma Sistemi",
-    glyph: "text-label-sorter",
+    glyph: "shape-sorter",
   },
   "toplanti-transkripsiyonu-ve-ozeti": {
     name: "Toplantı Transkripsiyonu ve Özeti",
@@ -32,7 +32,7 @@ export const aiToolsPrograms = {
   },
   "yapay-zeka-ile-urun-aciklamasi-uretimi": {
     name: "Yapay Zekâ ile Ürün Açıklaması Üretimi",
-    glyph: "product-description-pen",
+    glyph: "product-tag-lines",
   },
   "urun-yorumu-analizi": {
     name: "Ürün Yorumu Analizi",
@@ -72,7 +72,7 @@ export const aiToolsPrograms = {
   },
   "kurumsal-yapay-zeka-asistani": {
     name: "Kurumsal Yapay Zekâ Asistanı",
-    glyph: "corporate-assistant-chat",
+    glyph: "assistant-robot",
   },
   "yapay-zeka-destekli-ceviri": {
     name: "Yapay Zekâ Destekli Çeviri Sistemi",
@@ -80,7 +80,7 @@ export const aiToolsPrograms = {
   },
   "yapay-zeka-ile-icerik-uretimi": {
     name: "Yapay Zekâ ile İçerik Üretimi",
-    glyph: "content-pen-frame",
+    glyph: "pen-nib",
   },
   "yapay-zeka-ile-dokuman-ozetleme": {
     name: "Yapay Zekâ ile Doküman Özetleme",

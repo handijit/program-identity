@@ -3,12 +3,12 @@
 import type { Glyph } from "../glyph";
 
 export const marketplaceAndECommerceGlyphs = {
-  "marketplace-storefront-sync": {
-    d: "M3 9l1.5-5h15L21 9M3 9a3 3 0 0 0 6 0a3 3 0 0 0 6 0a3 3 0 0 0 6 0M4.5 12v9h15v-9M10 21v-5h4v5",
+  "shopping-bag": {
+    d: "M5 8h14l-1 13H6zM9 8V6.5a3 3 0 0 1 6 0V8M9 11.5h.01M15 11.5h.01",
     cx: 12,
-    cy: 12.5,
-    w: 18,
-    h: 17,
+    cy: 12.25,
+    w: 14,
+    h: 17.5,
   },
   "online-cart-sync": {
     d: "M5.5 3h13a2.5 2.5 0 0 1 2.5 2.5v13a2.5 2.5 0 0 1-2.5 2.5h-13a2.5 2.5 0 0 1-2.5-2.5v-13a2.5 2.5 0 0 1 2.5-2.5zM3 7h18M6.5 10.5h2l1.5 5h6.5l1.5-4H9M10.5 18h.01M15.5 18h.01",

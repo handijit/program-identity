@@ -4,10 +4,7 @@
 import type { GlyphName } from "../glyphs";
 
 export const agriculturePrograms = {
-  "ciftlik-yonetim": {
-    name: "Çiftlik Yönetim Yazılımı",
-    glyph: "farm-tractor",
-  },
+  "ciftlik-yonetim": { name: "Çiftlik Yönetim Yazılımı", glyph: "barn" },
   "findik-yonetim": { name: "Fındık Yönetim Yazılımı", glyph: "hazelnut" },
   "hal-komisyoncu": {
     name: "Hal Komisyoncu Programı",

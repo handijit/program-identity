@@ -81,9 +81,9 @@ programLogoSvg({
 - `programLogoMarkup(...)`: `{ defs, body }` in the 100-unit space, to compose.
 - `traySvg({ glyph, size, label? })`: the macOS template tray icon on a 16 grid (equal drawn area
   capped by a 15 × 14 box, centred, stroke 1.5); `TRAY_LAYOUT`.
-- `GLYPHS`, `GLYPH_NAMES`, `glyphOf`, `isGlyphName`; `LAYOUTS`, `layoutFor`, `placeGlyph`,
+- `GLYPHS`, `GLYPHS_BY_ENGINE`, `GLYPH_NAMES`, `glyphOf`, `isGlyphName`; `LAYOUTS`, `layoutFor`, `placeGlyph`,
   `strokeWeightFor`.
-- `PROGRAMS`, `resolveProgram(declaration, registry?)`, `assertValidRegistry(registry)`.
+- `PROGRAMS`, `PROGRAMS_BY_ENGINE`, `resolveProgram(declaration, registry?)`, `assertValidRegistry(registry)`.
 - `ProgramIdentityError` with `code`.
 - `/react`: `<ProgramLogo glyph="car" size={32} label="…" className="…" />` renders the same
   SVG with ids unique on the page.
@@ -92,19 +92,41 @@ programLogoSvg({
 
 ## Glyphs
 
-| Program (id)        | Glyph       |
-| ------------------- | ----------- |
-| `oto-servis`        | `car`       |
-| `lastik-oteli`      | `tire`      |
-| `teknik-servis`     | `wrench`    |
-| `telefon-tamiri`    | `phone`     |
-| `beyaz-esya-servis` | `washer`    |
-| `kombi-servis`      | `flame`     |
-| `klima-servis`      | `snowflake` |
+All 264 Han Dijit programs in program-docs are registered, each with its own glyph (264 glyphs,
+24 engines). `GLYPHS_BY_ENGINE` and `PROGRAMS_BY_ENGINE` give them per engine; `GLYPHS` and
+`PROGRAMS` merge them.
 
-These are the service engine's programs. Every program in program-docs gets its own glyph. The glyphs
-live in one file per engine (`lib/shared/glyphs/<engine>.ts`), drawn by the rules of
-[`STYLE.md`](./lib/shared/glyphs/STYLE.md). The drawer writes only `d`:
+| Engine                           | Programs |
+| -------------------------------- | -------- |
+| `accommodation`                  | 9        |
+| `agriculture`                    | 6        |
+| `ai-tools`                       | 25       |
+| `bookkeeping-and-finance`        | 16       |
+| `business-intelligence`          | 3        |
+| `case-management`                | 23       |
+| `cutting-optimization`           | 5        |
+| `device-integration`             | 6        |
+| `exam-tools`                     | 3        |
+| `maintenance`                    | 6        |
+| `manufacturing-and-erp`          | 46       |
+| `marketplace-and-e-commerce`     | 6        |
+| `membership-courses-and-dues`    | 16       |
+| `practice-management`            | 13       |
+| `project-and-records`            | 8        |
+| `quality-safety-and-environment` | 17       |
+| `restaurant`                     | 4        |
+| `sales-crm`                      | 10       |
+| `salon`                          | 5        |
+| `service-and-work-order`         | 7        |
+| `shipping`                       | 1        |
+| `specialty-retail`               | 7        |
+| `trip-fleet-and-rental`          | 7        |
+| `workforce-and-hr`               | 15       |
+
+The service engine's glyphs (`car`, `tire`, `wrench`, `phone`, `washer`, `flame`, `snowflake`)
+are the drawing references. The glyphs live in one file per engine
+(`lib/shared/glyphs/<engine>.ts`), drawn by the rules of [`STYLE.md`](./lib/shared/glyphs/STYLE.md).
+The drawer writes only `d`:
 
 ```sh
 npm run glyphs -- <engine>        # fill the bounds, register the engine's drawn programs
@@ -113,7 +135,7 @@ npm run sync:programs             # regenerate lib/shared/programs/* from progra
 ```
 
 The registry (`PROGRAMS`, `PROGRAMS_BY_ENGINE`) is generated from program-docs. A program is
-registered once its glyph is drawn. Until then `npm run glyphs -- <engine>` prints it as pending.
+registered once its glyph is drawn; `npm run glyphs -- <engine>` prints the ones still pending.
 
 ## Contributing
 

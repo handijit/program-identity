@@ -17,19 +17,19 @@ export const deviceIntegrationGlyphs = {
     w: 17,
     h: 14.5,
   },
-  "utility-meter-factory": {
+  "utility-meter": {
     d: "M7.5 3h9a2.5 2.5 0 0 1 2.5 2.5v13a2.5 2.5 0 0 1-2.5 2.5h-9a2.5 2.5 0 0 1-2.5-2.5v-13a2.5 2.5 0 0 1 2.5-2.5zM8 6.5h8v4h-8zM8.5 17a3.5 3.5 0 0 1 7 0M12 17l2-2.5",
     cx: 12,
     cy: 12,
     w: 14,
     h: 18,
   },
-  "queue-ticket-number": {
-    d: "M4 5h16M7 5v14l2-1.5 2 1.5 2-1.5 2 1.5 2-1.5V5M10 9.5h4M9.5 13h5",
+  "queue-ticket": {
+    d: "M3 6.5h18v3.5a2 2 0 0 0 0 4v3.5H3V14a2 2 0 0 0 0-4zM15.5 6.5v11M7 10h4M7 14h4",
     cx: 12,
     cy: 12,
-    w: 16,
-    h: 14,
+    w: 18,
+    h: 11,
   },
   "pharmacy-duty-screen": {
     d: "M5.5 4h13a2.5 2.5 0 0 1 2.5 2.5v7a2.5 2.5 0 0 1-2.5 2.5h-13a2.5 2.5 0 0 1-2.5-2.5v-7a2.5 2.5 0 0 1 2.5-2.5zM12 16v4M8.5 20h7M12 7v6M9 10h6",

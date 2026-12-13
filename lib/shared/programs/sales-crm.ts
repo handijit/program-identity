@@ -8,27 +8,24 @@ export const salesCrmPrograms = {
     name: "Kampanya Yönetim Sistemi",
     glyph: "coupon-megaphone",
   },
-  crm: { name: "CRM Yazılımı", glyph: "handshake-funnel" },
+  crm: { name: "CRM Yazılımı", glyph: "sales-funnel" },
   "beyaz-esya-bayi": {
     name: "Beyaz Eşya Bayi CRM Yazılımı",
-    glyph: "washing-machine-tag",
+    glyph: "refrigerator",
   },
   "tarim-makineleri": {
     name: "Tarım Makineleri CRM Yazılımı",
     glyph: "tractor-side",
   },
   ambalaj: { name: "Ambalaj CRM Yazılımı", glyph: "cardboard-box-spec" },
-  "makine-imalat": {
-    name: "Makine İmalat CRM Yazılımı",
-    glyph: "industrial-press",
-  },
-  "metal-isleme": { name: "Metal İşleme CRM Yazılımı", glyph: "lathe-chuck" },
+  "makine-imalat": { name: "Makine İmalat CRM Yazılımı", glyph: "robot-arm" },
+  "metal-isleme": { name: "Metal İşleme CRM Yazılımı", glyph: "anvil" },
   "otomotiv-yan-sanayi": {
     name: "Otomotiv Yan Sanayi CRM Yazılımı",
     glyph: "engine-piston",
   },
-  plastik: { name: "Plastik CRM Yazılımı", glyph: "injection-mold-pellets" },
-  tekstil: { name: "Tekstil CRM Yazılımı", glyph: "fabric-roll-swatch" },
+  plastik: { name: "Plastik CRM Yazılımı", glyph: "plastic-bottle" },
+  tekstil: { name: "Tekstil CRM Yazılımı", glyph: "thread-spool" },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

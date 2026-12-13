@@ -21,15 +21,12 @@ export const caseManagementPrograms = {
     name: "Kongre Organizasyon CRM Yazılımı",
     glyph: "congress-podium",
   },
-  "sigorta-acentesi": {
-    name: "Sigorta Acentesi Programı",
-    glyph: "insurance-umbrella-shield",
-  },
+  "sigorta-acentesi": { name: "Sigorta Acentesi Programı", glyph: "umbrella" },
   "yatirim-danismanligi": {
     name: "Yatırım Danışmanlığı CRM Yazılımı",
     glyph: "investment-growth-coin",
   },
-  "ic-mimarlik": { name: "İç Mimarlık CRM Yazılımı", glyph: "armchair-lamp" },
+  "ic-mimarlik": { name: "İç Mimarlık CRM Yazılımı", glyph: "floor-lamp" },
   "insaat-proje": { name: "İnşaat Proje Takip Programı", glyph: "tower-crane" },
   "konut-projesi": {
     name: "Konut Projesi CRM Yazılımı",
@@ -45,7 +42,7 @@ export const caseManagementPrograms = {
   },
   "gumruk-musavirligi": {
     name: "Gümrük Müşavirliği Takip Programı",
-    glyph: "customs-gate",
+    glyph: "container-check",
   },
   "danismanlik-sirketi": {
     name: "Danışmanlık Şirketi CRM Yazılımı",
@@ -53,7 +50,7 @@ export const caseManagementPrograms = {
   },
   "insan-kaynaklari-ajansi-aday": {
     name: "İnsan Kaynakları Ajansı Aday Takip Sistemi",
-    glyph: "candidate-pipeline",
+    glyph: "person-check",
   },
   "reklam-ajansi-proje-yonetim": {
     name: "Reklam Ajansı Proje Yönetim Yazılımı",
@@ -77,15 +74,15 @@ export const caseManagementPrograms = {
   },
   "yapi-denetim": {
     name: "Yapı Denetim Takip Programı",
-    glyph: "hardhat-clipboard",
+    glyph: "spirit-level",
   },
   "arabuluculuk-dosya": {
     name: "Arabuluculuk Dosya Takip Programı",
-    glyph: "mediation-table",
+    glyph: "balance-scale",
   },
   "marka-ve-patent-vekili": {
     name: "Marka ve Patent Vekili Takip Programı",
-    glyph: "trademark-ribbon",
+    glyph: "patent-lightbulb",
   },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>

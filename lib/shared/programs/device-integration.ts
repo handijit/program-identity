@@ -11,9 +11,9 @@ export const deviceIntegrationPrograms = {
   },
   "osb-sayac-okuma-ve-faturalama": {
     name: "OSB Sayaç Okuma ve Faturalama Yazılımı",
-    glyph: "utility-meter-factory",
+    glyph: "utility-meter",
   },
-  siramatik: { name: "Sıramatik Sistemi", glyph: "queue-ticket-number" },
+  siramatik: { name: "Sıramatik Sistemi", glyph: "queue-ticket" },
   "nobetci-eczane-ekrani": {
     name: "Nöbetçi Eczane Ekranı",
     glyph: "pharmacy-duty-screen",

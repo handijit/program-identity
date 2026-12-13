@@ -6,13 +6,21 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-14
+
 ### Added
 
-- `GLYPHS_BY_ENGINE` and `PROGRAMS_BY_ENGINE`. The glyphs now live in one file per engine, and the
+- Pictograms for all 264 Han Dijit programs in program-docs, one per program, drawn by the rules
+  of `lib/shared/glyphs/STYLE.md`; the registry holds all 264 programs.
+- `GLYPHS_BY_ENGINE` and `PROGRAMS_BY_ENGINE`. The glyphs live in one file per engine, and the
   registry is generated from program-docs (`npm run sync:programs`). A program is registered once
   its glyph is drawn.
 - Tooling for drawing glyphs: `npm run glyphs` (bounds from the path), `npm run sheet` (contact
   sheet) and `lib/shared/glyphs/STYLE.md`.
+
+### Changed
+
+- The gzip budget of `build/index.mjs` is 35 kB (30.4 kB measured with every glyph).
 
 ## [1.1.0] - 2026-12-13
 
@@ -41,6 +49,7 @@ All notable changes to this package are documented here. The format follows
   (16…1024), the three layout SVGs, the in-app logo and the download page image (1200×630 and
   2400×1260), rendered with resvg and the bundled Archivo (SIL OFL 1.1).
 
-[Unreleased]: https://github.com/handijit/program-identity/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/handijit/program-identity/compare/v1.2.0...HEAD
+[1.2.0]: https://github.com/handijit/program-identity/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/handijit/program-identity/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/handijit/program-identity/releases/tag/v1.0.0

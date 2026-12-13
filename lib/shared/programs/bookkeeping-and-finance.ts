@@ -4,14 +4,11 @@
 import type { GlyphName } from "../glyphs";
 
 export const bookkeepingAndFinancePrograms = {
-  "on-muhasebe": { name: "Ön Muhasebe Programı", glyph: "ledger-coins" },
+  "on-muhasebe": { name: "Ön Muhasebe Programı", glyph: "coin-stack" },
   "fatura-kesme": { name: "Fatura Kesme Programı", glyph: "invoice-stamp" },
-  "cari-hesap": {
-    name: "Cari Hesap Takip Programı",
-    glyph: "debt-ledger-person",
-  },
+  "cari-hesap": { name: "Cari Hesap Takip Programı", glyph: "person-arrows" },
   "cek-senet": { name: "Çek Senet Takip Programı", glyph: "cheque-promissory" },
-  vade: { name: "Vade Takip Programı", glyph: "due-date-calendar" },
+  vade: { name: "Vade Takip Programı", glyph: "hourglass" },
   "nakit-akis": { name: "Nakit Akış Programı", glyph: "cash-flow-arrows" },
   "pos-mutabakat": {
     name: "POS Mutabakat Programı",
@@ -19,7 +16,7 @@ export const bookkeepingAndFinancePrograms = {
   },
   "taksitli-satis": {
     name: "Taksitli Satış Takip Programı",
-    glyph: "installment-steps",
+    glyph: "card-installments",
   },
   "teklif-hazirlama": {
     name: "Teklif Hazırlama Programı",
@@ -37,21 +34,15 @@ export const bookkeepingAndFinancePrograms = {
     name: "Satış Prim Hesaplama Programı",
     glyph: "commission-medal",
   },
-  "imalat-muhasebe": {
-    name: "İmalat Muhasebe Programı",
-    glyph: "factory-cost-gear",
-  },
-  "dis-ticaret": {
-    name: "Dış Ticaret Programı",
-    glyph: "export-container-globe",
-  },
+  "imalat-muhasebe": { name: "İmalat Muhasebe Programı", glyph: "cost-gear" },
+  "dis-ticaret": { name: "Dış Ticaret Programı", glyph: "container-ship" },
   "sozlesme-yonetim": {
     name: "Sözleşme Yönetim Sistemi",
     glyph: "contract-signature",
   },
   "tedarikci-degerlendirme": {
     name: "Tedarikçi Değerlendirme Programı",
-    glyph: "supplier-scorecard",
+    glyph: "trophy",
   },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>

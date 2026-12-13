@@ -60,7 +60,7 @@ describe("registry", () => {
 
   test("refuses another program's glyph, a changed glyph, a wrong id and an unknown glyph", () => {
     expect(() =>
-      resolveProgram({ name: "Oto Galeri Takip Programı", glyph: "car" })
+      resolveProgram({ name: "Kütüphane Takip Programı", glyph: "car" })
     ).toThrow(code("GLYPH_TAKEN"));
     expect(() =>
       resolveProgram({ name: "Oto Servis Takip Programı", glyph: "tire" })

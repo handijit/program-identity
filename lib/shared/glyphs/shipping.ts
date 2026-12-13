@@ -3,11 +3,11 @@
 import type { Glyph } from "../glyph";
 
 export const shippingGlyphs = {
-  "parcel-shipping-label": {
-    d: "M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9M8 5.25l8 4.5",
+  "parcel-delivery": {
+    d: "M10 5h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM13 5v4h3V5M3 9h2.5M3 12h2.5M3 15h2.5",
     cx: 12,
     cy: 12,
-    w: 16,
-    h: 18,
+    w: 18,
+    h: 14,
   },
 } as const satisfies Record<string, Glyph>;

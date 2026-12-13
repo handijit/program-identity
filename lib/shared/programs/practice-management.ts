@@ -4,14 +4,14 @@
 import type { GlyphName } from "../glyphs";
 
 export const practiceManagementPrograms = {
-  hasta: { name: "Hasta Takip Programı", glyph: "patient-chart-stethoscope" },
+  hasta: { name: "Hasta Takip Programı", glyph: "stethoscope" },
   "dis-klinigi-hasta": {
     name: "Diş Kliniği Hasta Takip Programı",
     glyph: "tooth-molar",
   },
   "estetik-klinik-hasta": {
     name: "Estetik Klinik Hasta Takip Programı",
-    glyph: "aesthetic-face-contour",
+    glyph: "lips",
   },
   "isitme-cihazi-merkezi": {
     name: "İşitme Cihazı Merkezi CRM Yazılımı",
@@ -44,11 +44,11 @@ export const practiceManagementPrograms = {
   },
   "fizik-tedavi-merkezi-hasta": {
     name: "Fizik Tedavi Merkezi Hasta Takip Programı",
-    glyph: "physio-knee-joint",
+    glyph: "bone",
   },
   "psikolog-danisan": {
     name: "Psikolog Danışan Takip Programı",
-    glyph: "therapy-armchair",
+    glyph: "therapy-couch",
   },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>

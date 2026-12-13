@@ -4,7 +4,7 @@
 import type { GlyphName } from "../glyphs";
 
 export const qualitySafetyAndEnvironmentPrograms = {
-  kalibrasyon: { name: "Kalibrasyon Takip Programı", glyph: "caliper" },
+  kalibrasyon: { name: "Kalibrasyon Takip Programı", glyph: "dial-gauge" },
   "kkdik-ve-gbf-yonetim": {
     name: "KKDİK ve GBF Yönetim Yazılımı",
     glyph: "ghs-hazard-diamond",
@@ -39,7 +39,7 @@ export const qualitySafetyAndEnvironmentPrograms = {
     name: "Risk Değerlendirme Programı",
     glyph: "warning-triangle-clipboard",
   },
-  "atik-yonetim": { name: "Atık Yönetim Yazılımı", glyph: "waste-bin-label" },
+  "atik-yonetim": { name: "Atık Yönetim Yazılımı", glyph: "waste-bin" },
   sterilizasyon: { name: "Sterilizasyon Takip Sistemi", glyph: "autoclave" },
   spc: { name: "SPC Yazılımı", glyph: "control-chart" },
   "skdm-raporlama": {

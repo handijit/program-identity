@@ -6,7 +6,7 @@ import type { GlyphName } from "../glyphs";
 export const shippingPrograms = {
   "kargo-entegrasyon": {
     name: "Kargo Entegrasyon Programı",
-    glyph: "parcel-shipping-label",
+    glyph: "parcel-delivery",
   },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>

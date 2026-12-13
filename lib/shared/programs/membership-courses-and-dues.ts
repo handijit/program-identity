@@ -18,11 +18,11 @@ export const membershipCoursesAndDuesPrograms = {
   },
   "dershane-otomasyon": {
     name: "Dershane Otomasyon Programı",
-    glyph: "optical-answer-sheet",
+    glyph: "book-stack",
   },
   "dil-kursu-otomasyon": {
     name: "Dil Kursu Otomasyon Programı",
-    glyph: "language-speech-bubbles",
+    glyph: "language-headset",
   },
   "etut-merkezi-otomasyon": {
     name: "Etüt Merkezi Otomasyon Programı",
@@ -30,7 +30,7 @@ export const membershipCoursesAndDuesPrograms = {
   },
   "muzik-kursu-otomasyon": {
     name: "Müzik Kursu Otomasyon Programı",
-    glyph: "treble-clef-note",
+    glyph: "music-notes",
   },
   "ogrenci-yurdu-otomasyon": {
     name: "Öğrenci Yurdu Otomasyon Programı",
@@ -40,22 +40,13 @@ export const membershipCoursesAndDuesPrograms = {
     name: "AVM Yönetim Yazılımı",
     glyph: "shopping-mall-storefronts",
   },
-  "site-yonetim": {
-    name: "Site Yönetim Programı",
-    glyph: "apartment-complex-gate",
-  },
+  "site-yonetim": { name: "Site Yönetim Programı", glyph: "estate-gate" },
   "cami-dernegi-yonetim": {
     name: "Cami Derneği Yönetim Yazılımı",
     glyph: "mosque-dome-minaret",
   },
-  "sendika-uye": {
-    name: "Sendika Üye Takip Programı",
-    glyph: "union-joined-hands",
-  },
-  "dernek-uye": {
-    name: "Dernek Üye Takip Programı",
-    glyph: "association-member-card",
-  },
+  "sendika-uye": { name: "Sendika Üye Takip Programı", glyph: "people-group" },
+  "dernek-uye": { name: "Dernek Üye Takip Programı", glyph: "ballot-box" },
   "futbol-okulu-ogrenci": {
     name: "Futbol Okulu Öğrenci Takip Programı",
     glyph: "football-training-cone",

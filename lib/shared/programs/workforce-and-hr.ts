@@ -5,18 +5,18 @@ import type { GlyphName } from "../glyphs";
 
 export const workforceAndHrPrograms = {
   "qr-kodlu-gecis": { name: "QR Kodlu Geçiş Sistemi", glyph: "qr-turnstile" },
-  "yemekhane-kart": { name: "Yemekhane Kart Sistemi", glyph: "meal-tray-card" },
+  "yemekhane-kart": { name: "Yemekhane Kart Sistemi", glyph: "fork-knife" },
   "kartli-pdks": {
     name: "Kartlı PDKS Sistemi",
     glyph: "proximity-card-reader",
   },
-  okr: { name: "OKR Yazılımı", glyph: "target-key-result" },
+  okr: { name: "OKR Yazılımı", glyph: "summit-flag" },
   ik: { name: "İK Yazılımı", glyph: "org-chart-person" },
   "nobet-cizelgesi": {
     name: "Nöbet Çizelgesi Programı",
     glyph: "duty-roster-moon",
   },
-  izin: { name: "İzin Takip Programı", glyph: "leave-calendar-sun" },
+  izin: { name: "İzin Takip Programı", glyph: "palm-tree" },
   "vardiya-planlama": {
     name: "Vardiya Planlama Programı",
     glyph: "shift-rotation-clock",
@@ -24,7 +24,7 @@ export const workforceAndHrPrograms = {
   "qr-kodlu-pdks": { name: "QR Kodlu PDKS Sistemi", glyph: "phone-scan-qr" },
   "ziyaretci-yonetim": {
     name: "Ziyaretçi Yönetim Sistemi",
-    glyph: "visitor-badge-lanyard",
+    glyph: "visitor-door",
   },
   "parmak-izli-pdks": {
     name: "Parmak İzli PDKS Sistemi",
@@ -32,10 +32,10 @@ export const workforceAndHrPrograms = {
   },
   "bekci-tur-kontrol": {
     name: "Bekçi Tur Kontrol Sistemi",
-    glyph: "patrol-checkpoint-tag",
+    glyph: "location-pin-check",
   },
   "e-ozluk": { name: "e-Özlük Sistemi", glyph: "personnel-folder-stack" },
-  bordro: { name: "Bordro Programı", glyph: "payslip-stack" },
+  bordro: { name: "Bordro Programı", glyph: "pay-envelope" },
   puantaj: { name: "Puantaj Programı", glyph: "timesheet-grid-clock" },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>

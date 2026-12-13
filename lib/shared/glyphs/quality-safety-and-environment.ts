@@ -32,11 +32,11 @@ export const qualitySafetyAndEnvironmentGlyphs = {
     h: 18,
   },
   "test-tube-rack": {
-    d: "M3 4v11.5a1.5 1.5 0 0 0 3 0V4M10.5 4v11.5a1.5 1.5 0 0 0 3 0V4M18 4v11.5a1.5 1.5 0 0 0 3 0V4M3 20.5h18M3 12h3M10.5 9.5h3M18 14h3",
+    d: "M4.5 4v11a2 2 0 0 0 4 0V4M10 4v11a2 2 0 0 0 4 0V4M15.5 4v11a2 2 0 0 0 4 0V4M3 9h18M3 21h18M3 9v12M21 9v12",
     cx: 12,
-    cy: 12.25,
+    cy: 12.5,
     w: 18,
-    h: 16.5,
+    h: 17,
   },
   "hard-hat": {
     d: "M5 16v-1a7 7 0 0 1 14 0v1M4.5 16h15a1.5 1.5 0 0 1 0 3h-15a1.5 1.5 0 0 1 0-3zM10 8.5V12M14 8.5V12",
@@ -73,8 +73,8 @@ export const qualitySafetyAndEnvironmentGlyphs = {
     w: 14,
     h: 18,
   },
-  "waste-bin-label": {
-    d: "M3 6.5h18M10 6.5V4h4v2.5M5 6.5L6.5 21h11L19 6.5M9 11h6v4.5H9z",
+  "waste-bin": {
+    d: "M3 7h18M9.5 7V4h5v3M5 7l1.5 12h11L19 7M10 10.5v5M14 10.5v5M8 21h.01M16 21h.01",
     cx: 12,
     cy: 12.5,
     w: 18,
@@ -115,11 +115,11 @@ export const qualitySafetyAndEnvironmentGlyphs = {
     w: 18,
     h: 14,
   },
-  caliper: {
-    d: "M9.5 7H3v6.5l3.5 4V10h3M15.5 7H21v3h-5.5M9.5 5.5h6v6H13v2l-3.5 4zM17.5 7v1M19.5 7v1",
+  "dial-gauge": {
+    d: "M12 7.5a6.5 6.5 0 1 0 0 13a6.5 6.5 0 1 0 0-13zM12 7.5V4M9.5 3.5h5M12 14l3-3M7.5 14h1M15.5 14h1M12 9.5v1",
     cx: 12,
-    cy: 11.5,
-    w: 18,
-    h: 12,
+    cy: 12,
+    w: 13,
+    h: 17,
   },
 } as const satisfies Record<string, Glyph>;

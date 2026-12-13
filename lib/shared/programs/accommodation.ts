@@ -7,12 +7,9 @@ export const accommodationPrograms = {
   "otel-otomasyon": { name: "Otel Otomasyon Programı", glyph: "hotel-bell" },
   "butik-otel-otomasyon": {
     name: "Butik Otel Otomasyon Programı",
-    glyph: "room-key-tag",
+    glyph: "room-key",
   },
-  "pansiyon-otomasyon": {
-    name: "Pansiyon Otomasyon Programı",
-    glyph: "guesthouse-window-shutters",
-  },
+  "pansiyon-otomasyon": { name: "Pansiyon Otomasyon Programı", glyph: "bed" },
   "marina-yonetim": {
     name: "Marina Yönetim Sistemi",
     glyph: "sailboat-mooring-cleat",
@@ -21,10 +18,7 @@ export const accommodationPrograms = {
     name: "Günlük Kiralık Ev İzin ve Bildirim Yazılımı",
     glyph: "rental-house-permit",
   },
-  "dugun-salonu": {
-    name: "Düğün Salonu Takip Programı",
-    glyph: "wedding-hall-chandelier",
-  },
+  "dugun-salonu": { name: "Düğün Salonu Takip Programı", glyph: "chandelier" },
   "hali-saha-otomasyon": {
     name: "Halı Saha Otomasyon Programı",
     glyph: "football-pitch-goal",

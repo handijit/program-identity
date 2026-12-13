@@ -9,7 +9,7 @@ export const cuttingOptimizationPrograms = {
     glyph: "cut-plan-sheet",
   },
   "sac-nesting": { name: "Sac Nesting Yazılımı", glyph: "laser-cut-nest" },
-  "cam-kesim": { name: "Cam Kesim Programı", glyph: "glass-cutter-wheel" },
+  "cam-kesim": { name: "Cam Kesim Programı", glyph: "glass-cutter" },
   "mdf-ve-panel-kesim": {
     name: "MDF ve Panel Kesim Programı",
     glyph: "panel-saw",

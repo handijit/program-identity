@@ -6,7 +6,7 @@ import type { GlyphName } from "../glyphs";
 export const tripFleetAndRentalPrograms = {
   "uluslararasi-nakliye": {
     name: "Uluslararası Nakliye Takip Programı",
-    glyph: "globe-semi-truck",
+    glyph: "semi-truck",
   },
   "arac-kiralama-otomasyon": {
     name: "Araç Kiralama Otomasyon Programı",

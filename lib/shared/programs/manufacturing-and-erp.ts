@@ -5,12 +5,12 @@ import type { GlyphName } from "../glyphs";
 
 export const manufacturingAndErpPrograms = {
   erp: { name: "ERP Yazılımı", glyph: "factory-ledger" },
-  mrp: { name: "MRP Yazılımı", glyph: "material-tree" },
+  mrp: { name: "MRP Yazılımı", glyph: "pallet-boxes" },
   "maliyet-hesaplama": {
     name: "Maliyet Hesaplama Programı",
     glyph: "cost-calculator",
   },
-  oee: { name: "OEE Takip Sistemi", glyph: "oee-gauge" },
+  oee: { name: "OEE Takip Sistemi", glyph: "oee-rings" },
   uretim: { name: "Üretim Takip Programı", glyph: "work-order-clipboard" },
   "uretim-planlama": { name: "Üretim Planlama Programı", glyph: "gantt-bars" },
   "uretim-izlenebilirlik": {
@@ -43,16 +43,13 @@ export const manufacturingAndErpPrograms = {
   "gida-erp": { name: "Gıda ERP Yazılımı", glyph: "food-jar" },
   "kimya-erp": { name: "Kimya ERP Yazılımı", glyph: "chemical-drum" },
   "konfeksiyon-erp": { name: "Konfeksiyon ERP Yazılımı", glyph: "t-shirt" },
-  "kozmetik-erp": { name: "Kozmetik ERP Yazılımı", glyph: "cream-jar" },
+  "kozmetik-erp": { name: "Kozmetik ERP Yazılımı", glyph: "cosmetic-tube" },
   "makine-imalat-erp": {
     name: "Makine İmalat ERP Yazılımı",
     glyph: "machine-nameplate",
   },
-  "mermer-erp": { name: "Mermer ERP Yazılımı", glyph: "marble-slab" },
-  "metal-isleme-erp": {
-    name: "Metal İşleme ERP Yazılımı",
-    glyph: "steel-bar-stock",
-  },
+  "mermer-erp": { name: "Mermer ERP Yazılımı", glyph: "marble-column" },
+  "metal-isleme-erp": { name: "Metal İşleme ERP Yazılımı", glyph: "i-beam" },
   "mobilya-erp": { name: "Mobilya ERP Yazılımı", glyph: "armchair" },
   "otomotiv-yan-sanayi-erp": {
     name: "Otomotiv Yan Sanayi ERP Yazılımı",
@@ -62,11 +59,11 @@ export const manufacturingAndErpPrograms = {
   "tekstil-erp": { name: "Tekstil ERP Yazılımı", glyph: "fabric-roll" },
   "ambalaj-uretim": {
     name: "Ambalaj Üretim Takip Yazılımı",
-    glyph: "die-cutting-press",
+    glyph: "box-die-line",
   },
   "ayakkabi-uretim": {
     name: "Ayakkabı Üretim Takip Yazılımı",
-    glyph: "sole-press",
+    glyph: "high-heel",
   },
   "cam-uretim": {
     name: "Cam Üretim Takip Yazılımı",
@@ -98,16 +95,13 @@ export const manufacturingAndErpPrograms = {
   },
   "kozmetik-uretim": {
     name: "Kozmetik Üretim Takip Yazılımı",
-    glyph: "filling-nozzle",
+    glyph: "pump-bottle",
   },
   "makine-imalat-uretim": {
     name: "Makine İmalat Üretim Takip Yazılımı",
-    glyph: "overhead-crane-hook",
+    glyph: "crane-hook",
   },
-  "matbaa-uretim": {
-    name: "Matbaa Üretim Takip Yazılımı",
-    glyph: "printing-press",
-  },
+  "matbaa-uretim": { name: "Matbaa Üretim Takip Yazılımı", glyph: "printer" },
   "metal-isleme-uretim": {
     name: "Metal İşleme Üretim Takip Yazılımı",
     glyph: "cnc-lathe",

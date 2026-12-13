@@ -6,7 +6,7 @@ import type { GlyphName } from "../glyphs";
 export const marketplaceAndECommercePrograms = {
   "pazaryeri-entegrasyon": {
     name: "Pazaryeri Entegrasyon Programı",
-    glyph: "marketplace-storefront-sync",
+    glyph: "shopping-bag",
   },
   "e-ticaret-entegrasyon": {
     name: "E-Ticaret Entegrasyon Programı",

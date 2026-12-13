@@ -31,7 +31,7 @@ export const maintenanceGlyphs = {
     w: 18,
     h: 14.5,
   },
-  "car-maintenance-calendar": {
+  "oil-can": {
     d: "M4 19.5V14a2 2 0 0 1 2-2h7.5l3 3.5v4zM16.5 15.5L21 11M9.5 12V9M7.5 9h4M19.5 15l1 1.7a1.15 1.15 0 1 1-2 0z",
     cx: 12.5,
     cy: 14.25,

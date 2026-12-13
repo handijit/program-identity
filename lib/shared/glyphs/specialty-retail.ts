@@ -10,7 +10,7 @@ export const specialtyRetailGlyphs = {
     w: 13.33,
     h: 13.7,
   },
-  "flower-bouquet": {
+  tulip: {
     d: "M8 4l2 2.5L12 4l2 2.5L16 4v4a4 4 0 0 1-8 0zM12 12v9M12 18c-2.5 0-4-1.5-4.5-3.5 2.5 0 4 1.5 4.5 3.5zM12 16.5c2.5 0 4-1.5 4.5-3.5-2.5 0-4 1.5-4.5 3.5z",
     cx: 12,
     cy: 12.5,

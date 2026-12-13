@@ -3,7 +3,7 @@
 import type { Glyph } from "../glyph";
 
 export const salonGlyphs = {
-  "beauty-face-mask": {
+  lipstick: {
     d: "M8 13h8v8h-8zM9.5 13V7.5L14.5 4.5V13",
     cx: 12,
     cy: 12.75,

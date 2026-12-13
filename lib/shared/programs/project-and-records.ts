@@ -17,8 +17,8 @@ export const projectAndRecordsPrograms = {
     glyph: "document-version-stack",
   },
   "dijital-arsiv": { name: "Dijital Arşiv Sistemi", glyph: "archive-drawer" },
-  evrak: { name: "Evrak Takip Programı", glyph: "registry-stamp-envelope" },
-  hakedis: { name: "Hakediş Yazılımı", glyph: "progress-billing-crane" },
+  evrak: { name: "Evrak Takip Programı", glyph: "inbox-tray" },
+  hakedis: { name: "Hakediş Yazılımı", glyph: "building-coin" },
   "metraj-ve-kesif": {
     name: "Metraj ve Keşif Yazılımı",
     glyph: "blueprint-tape-measure",

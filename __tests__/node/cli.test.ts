@@ -137,7 +137,7 @@ describe("handijit-program-identity build", () => {
 
   test("refuses a glyph another program owns, and a package without a program", () => {
     const taken = program({
-      handijitProgram: { name: "Oto Galeri Takip Programı", glyph: "car" },
+      handijitProgram: { name: "Kütüphane Takip Programı", glyph: "car" },
     });
     expect(taken.run("build")).toBe(1);
     expect(taken.err[0]).toMatch(

@@ -10,14 +10,14 @@ export const salesCrmGlyphs = {
     w: 17,
     h: 15.5,
   },
-  "handshake-funnel": {
+  "sales-funnel": {
     d: "M3.5 4h17L14 12.5V18l-4 2.5v-8zM6.56 8h10.88",
     cx: 12,
     cy: 12.25,
     w: 17,
     h: 16.5,
   },
-  "washing-machine-tag": {
+  refrigerator: {
     d: "M8.5 3h7a2.5 2.5 0 0 1 2.5 2.5v13a2.5 2.5 0 0 1 -2.5 2.5h-7a2.5 2.5 0 0 1 -2.5 -2.5v-13a2.5 2.5 0 0 1 2.5 -2.5zM6 9.5h12M9.5 5.5V7M9.5 12v3",
     cx: 12,
     cy: 12,
@@ -38,14 +38,14 @@ export const salesCrmGlyphs = {
     w: 17,
     h: 18,
   },
-  "industrial-press": {
-    d: "M3.5 3h17v4h-17zM5.5 7v14M18.5 7v14M3 21h18M12 7v3M8.5 10h7v3h-7zM9.5 18h5",
-    cx: 12,
-    cy: 12,
-    w: 18,
-    h: 18,
+  "robot-arm": {
+    d: "M4.5 21h9M6.5 21v-2a2.5 2.5 0 0 1 5 0v2M9 16.5l-2.5-6 8-4M6.5 10.5h.01M14.5 6.5l3-2.5M14.5 6.5l3.5 1.5",
+    cx: 11.25,
+    cy: 12.5,
+    w: 13.5,
+    h: 17,
   },
-  "lathe-chuck": {
+  anvil: {
     d: "M3 5.5H21V9.5H17.5A2.5 2.5 0 0 0 15 12V14.5H18.5V19.5H6.5V14.5H10V12A2.5 2.5 0 0 0 7.5 9.5H7C4.8 9.5 3 8 3 5.5Z",
     cx: 12,
     cy: 12.5,
@@ -59,14 +59,14 @@ export const salesCrmGlyphs = {
     w: 12,
     h: 18,
   },
-  "injection-mold-pellets": {
+  "plastic-bottle": {
     d: "M10 3h4v2.5h-4zM10 5.5V7c-2 1-3 2.5-3 4.5V19a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-7.5c0-2-1-3.5-3-4.5V5.5M7 13.5h10",
     cx: 12,
     cy: 12,
     w: 10,
     h: 18,
   },
-  "fabric-roll-swatch": {
+  "thread-spool": {
     d: "M5.5 3h11a1.5 1.5 0 0 1 1.5 1.5v0a1.5 1.5 0 0 1 -1.5 1.5h-11a1.5 1.5 0 0 1 -1.5 -1.5v0a1.5 1.5 0 0 1 1.5 -1.5zM5.5 18h11a1.5 1.5 0 0 1 1.5 1.5v0a1.5 1.5 0 0 1 -1.5 1.5h-11a1.5 1.5 0 0 1 -1.5 -1.5v0a1.5 1.5 0 0 1 1.5 -1.5zM6.5 6v12M15.5 6v12M6.5 10.5l9-3M6.5 15.5l9-3M15.5 12.5c3 0 5 2 5 5.5",
     cx: 12.25,
     cy: 12,
