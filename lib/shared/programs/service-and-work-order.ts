@@ -5,15 +5,10 @@ import type { GlyphName } from "../glyphs";
 
 export const serviceAndWorkOrderPrograms = {
   "oto-servis": { name: "Oto Servis Takip Programı", glyph: "car" },
-  "lastik-oteli": { name: "Lastik Oteli Takip Programı", glyph: "tire" },
   "teknik-servis": { name: "Teknik Servis Takip Programı", glyph: "wrench" },
   "telefon-tamiri": { name: "Telefon Tamiri Takip Programı", glyph: "phone" },
-  "beyaz-esya-servis": {
-    name: "Beyaz Eşya Servis Takip Programı",
-    glyph: "washer",
-  },
   "kombi-servis": { name: "Kombi Servis Takip Programı", glyph: "flame" },
-  "klima-servis": { name: "Klima Servis Takip Programı", glyph: "snowflake" },
+  "lastik-oteli": { name: "Lastik Oteli Takip Programı", glyph: "tire" },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

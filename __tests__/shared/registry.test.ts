@@ -12,7 +12,7 @@ const code = (code: string): unknown => expect.objectContaining({ code });
 describe("registry", () => {
   test("the registered programs are valid: keyed by their ids, one glyph each", () => {
     expect(() => assertValidRegistry(PROGRAMS)).not.toThrow();
-    for (const id of ["oto-servis", "lastik-oteli", "klima-servis"])
+    for (const id of ["oto-servis", "lastik-oteli", "kombi-servis"])
       expect(PROGRAMS).toHaveProperty([id]);
     const ids = Object.values(PROGRAMS_BY_ENGINE).flatMap((programs) =>
       Object.keys(programs)

@@ -5,44 +5,9 @@ import type { GlyphName } from "../glyphs";
 
 export const bookkeepingAndFinancePrograms = {
   "on-muhasebe": { name: "Ön Muhasebe Programı", glyph: "coin-stack" },
-  "fatura-kesme": { name: "Fatura Kesme Programı", glyph: "invoice-stamp" },
-  "cari-hesap": { name: "Cari Hesap Takip Programı", glyph: "person-arrows" },
-  "cek-senet": { name: "Çek Senet Takip Programı", glyph: "cheque-promissory" },
-  vade: { name: "Vade Takip Programı", glyph: "hourglass" },
-  "nakit-akis": { name: "Nakit Akış Programı", glyph: "cash-flow-arrows" },
-  "pos-mutabakat": {
-    name: "POS Mutabakat Programı",
-    glyph: "pos-terminal-check",
-  },
   "taksitli-satis": {
     name: "Taksitli Satış Takip Programı",
     glyph: "card-installments",
-  },
-  "teklif-hazirlama": {
-    name: "Teklif Hazırlama Programı",
-    glyph: "quote-proposal",
-  },
-  "masraf-yonetim": {
-    name: "Masraf Yönetim Sistemi",
-    glyph: "expense-receipt-wallet",
-  },
-  "butce-yonetim": {
-    name: "Bütçe Yönetim Sistemi",
-    glyph: "budget-pie-target",
-  },
-  "satis-prim-hesaplama": {
-    name: "Satış Prim Hesaplama Programı",
-    glyph: "commission-medal",
-  },
-  "imalat-muhasebe": { name: "İmalat Muhasebe Programı", glyph: "cost-gear" },
-  "dis-ticaret": { name: "Dış Ticaret Programı", glyph: "container-ship" },
-  "sozlesme-yonetim": {
-    name: "Sözleşme Yönetim Sistemi",
-    glyph: "contract-signature",
-  },
-  "tedarikci-degerlendirme": {
-    name: "Tedarikçi Değerlendirme Programı",
-    glyph: "trophy",
   },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>

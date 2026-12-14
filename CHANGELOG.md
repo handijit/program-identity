@@ -6,6 +6,19 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-15
+
+### Removed
+
+- The 234 programs outside Han Dijit's portfolio and their pictograms: the registry holds the 30
+  programs of program-docs `PORTFOY.md` (13 engines), each with its own glyph. The engines
+  `agriculture`, `ai-tools`, `business-intelligence`, `case-management`, `cutting-optimization`,
+  `device-integration`, `exam-tools`, `maintenance`, `marketplace-and-e-commerce`,
+  `quality-safety-and-environment` and `shipping` are gone from `PROGRAMS_BY_ENGINE` and
+  `GLYPHS_BY_ENGINE`. A removed id or glyph name is no longer a `GlyphName`: `glyphOf` refuses it
+  with `UNKNOWN_GLYPH`, and `resolveProgram` treats a removed program as unregistered.
+  `INTERNAL_PROGRAMS` (`sablon`, `referans`) are unchanged.
+
 ## [1.3.0] - 2026-12-15
 
 ### Added

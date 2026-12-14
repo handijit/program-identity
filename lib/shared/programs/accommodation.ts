@@ -5,32 +5,6 @@ import type { GlyphName } from "../glyphs";
 
 export const accommodationPrograms = {
   "otel-otomasyon": { name: "Otel Otomasyon Programı", glyph: "hotel-bell" },
-  "butik-otel-otomasyon": {
-    name: "Butik Otel Otomasyon Programı",
-    glyph: "room-key",
-  },
-  "pansiyon-otomasyon": { name: "Pansiyon Otomasyon Programı", glyph: "bed" },
-  "marina-yonetim": {
-    name: "Marina Yönetim Sistemi",
-    glyph: "sailboat-mooring-cleat",
-  },
-  "gunluk-kiralik-ev-izin-ve-bildirim": {
-    name: "Günlük Kiralık Ev İzin ve Bildirim Yazılımı",
-    glyph: "rental-house-permit",
-  },
-  "dugun-salonu": { name: "Düğün Salonu Takip Programı", glyph: "chandelier" },
-  "hali-saha-otomasyon": {
-    name: "Halı Saha Otomasyon Programı",
-    glyph: "football-pitch-goal",
-  },
-  "otopark-otomasyon": {
-    name: "Otopark Otomasyon Programı",
-    glyph: "parking-barrier-gate",
-  },
-  "seyahat-acentesi": {
-    name: "Seyahat Acentesi Programı",
-    glyph: "suitcase-airplane",
-  },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

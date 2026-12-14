@@ -4,17 +4,8 @@
 import type { GlyphName } from "../glyphs";
 
 export const salonPrograms = {
-  "guzellik-merkezi": { name: "Güzellik Merkezi Programı", glyph: "lipstick" },
   kuafor: { name: "Kuaför Programı", glyph: "hair-dryer-blow" },
-  "lazer-epilasyon-merkezi": {
-    name: "Lazer Epilasyon Merkezi Programı",
-    glyph: "laser-handpiece-beam",
-  },
-  berber: { name: "Berber Programı", glyph: "barber-pole" },
-  "spa-ve-masaj-salonu-otomasyon": {
-    name: "Spa ve Masaj Salonu Otomasyon Programı",
-    glyph: "spa-hot-stones",
-  },
+  "guzellik-merkezi": { name: "Güzellik Merkezi Programı", glyph: "lipstick" },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

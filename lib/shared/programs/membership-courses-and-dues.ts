@@ -4,10 +4,6 @@
 import type { GlyphName } from "../glyphs";
 
 export const membershipCoursesAndDuesPrograms = {
-  "ogrenci-yoklama": {
-    name: "Öğrenci Yoklama Sistemi",
-    glyph: "roll-call-clipboard",
-  },
   "kurs-otomasyon": {
     name: "Kurs Otomasyon Programı",
     glyph: "course-chalkboard",
@@ -16,49 +12,11 @@ export const membershipCoursesAndDuesPrograms = {
     name: "Anaokulu Yönetim Yazılımı",
     glyph: "abc-toy-blocks",
   },
-  "dershane-otomasyon": {
-    name: "Dershane Otomasyon Programı",
-    glyph: "book-stack",
-  },
-  "dil-kursu-otomasyon": {
-    name: "Dil Kursu Otomasyon Programı",
-    glyph: "language-headset",
-  },
-  "etut-merkezi-otomasyon": {
-    name: "Etüt Merkezi Otomasyon Programı",
-    glyph: "homework-notebook-pencil",
-  },
-  "muzik-kursu-otomasyon": {
-    name: "Müzik Kursu Otomasyon Programı",
-    glyph: "music-notes",
-  },
-  "ogrenci-yurdu-otomasyon": {
-    name: "Öğrenci Yurdu Otomasyon Programı",
-    glyph: "dormitory-bunk-bed",
-  },
-  "avm-yonetim": {
-    name: "AVM Yönetim Yazılımı",
-    glyph: "shopping-mall-storefronts",
-  },
-  "site-yonetim": { name: "Site Yönetim Programı", glyph: "estate-gate" },
-  "cami-dernegi-yonetim": {
-    name: "Cami Derneği Yönetim Yazılımı",
-    glyph: "mosque-dome-minaret",
-  },
-  "sendika-uye": { name: "Sendika Üye Takip Programı", glyph: "people-group" },
-  "dernek-uye": { name: "Dernek Üye Takip Programı", glyph: "ballot-box" },
-  "futbol-okulu-ogrenci": {
-    name: "Futbol Okulu Öğrenci Takip Programı",
-    glyph: "football-training-cone",
-  },
   "spor-kulubu-yonetim": {
     name: "Spor Kulübü Yönetim Yazılımı",
     glyph: "sports-club-crest",
   },
-  "gonullu-yonetim": {
-    name: "Gönüllü Yönetim Sistemi",
-    glyph: "volunteer-heart-hand",
-  },
+  "site-yonetim": { name: "Site Yönetim Programı", glyph: "estate-gate" },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

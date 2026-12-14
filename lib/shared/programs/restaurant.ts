@@ -8,15 +8,6 @@ export const restaurantPrograms = {
     name: "Restoran Adisyon Programı",
     glyph: "restaurant-cloche",
   },
-  "kafe-adisyon": { name: "Kafe Adisyon Programı", glyph: "latte-cup-saucer" },
-  "fast-food-adisyon": {
-    name: "Fast Food Adisyon Programı",
-    glyph: "burger-and-fries",
-  },
-  "catering-yonetim": {
-    name: "Catering Yönetim Yazılımı",
-    glyph: "chafing-dish",
-  },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

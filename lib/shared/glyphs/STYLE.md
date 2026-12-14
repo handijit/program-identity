@@ -2,7 +2,7 @@
 
 Every Han Dijit desktop program has its own pictogram (D35). It sits on the cobalt tile in white,
 in the dock, the taskbar, a browser tab, the macOS menu bar (in black) and the website store. All
-of them are drawn in one system, so 264 of them read as one family.
+of them are drawn in one system, so all of them read as one family.
 
 ## Grid and margins
 
@@ -44,15 +44,13 @@ of them are drawn in one system, so 264 of them read as one family.
 
 These are in `service-and-work-order.ts`:
 
-| Glyph       | Program           | Shows                                                                   |
-| ----------- | ----------------- | ----------------------------------------------------------------------- |
-| `car`       | oto-servis        | a car from the front: body, a waist line, wheels and headlights as dots |
-| `tire`      | lastik-oteli      | a tyre and its rim: two circles                                         |
-| `wrench`    | teknik-servis     | an open-end wrench on the diagonal, as one outline                      |
-| `phone`     | telefon-tamiri    | a phone body (radius 2.5), a speaker line and a home dot                |
-| `washer`    | beyaz-esya-servis | a body (radius 2.5), the round door, a control line and a dot           |
-| `flame`     | kombi-servis      | a flame as one closed outline                                           |
-| `snowflake` | klima-servis      | three crossing lines and two chevrons                                   |
+| Glyph    | Program        | Shows                                                                   |
+| -------- | -------------- | ----------------------------------------------------------------------- |
+| `car`    | oto-servis     | a car from the front: body, a waist line, wheels and headlights as dots |
+| `tire`   | lastik-oteli   | a tyre and its rim: two circles                                         |
+| `wrench` | teknik-servis  | an open-end wrench on the diagonal, as one outline                      |
+| `phone`  | telefon-tamiri | a phone body (radius 2.5), a speaker line and a home dot                |
+| `flame`  | kombi-servis   | a flame as one closed outline                                           |
 
 ## Workflow
 

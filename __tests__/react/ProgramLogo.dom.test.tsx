@@ -39,7 +39,7 @@ describe("<ProgramLogo>", () => {
     const { container } = render(
       <>
         <ProgramLogo glyph="flame" size={64} />
-        <ProgramLogo glyph="snowflake" size={16} />
+        <ProgramLogo glyph="car" size={16} />
       </>
     );
     const ids = [...container.querySelectorAll("[id]")].map((node) => node.id);

@@ -92,38 +92,27 @@ programLogoSvg({
 
 ## Glyphs
 
-All 264 Han Dijit programs in program-docs are registered, each with its own glyph (264 glyphs,
-24 engines). `GLYPHS_BY_ENGINE` and `PROGRAMS_BY_ENGINE` give them per engine; `GLYPHS` and
-`PROGRAMS` merge them.
+The 30 programs of Han Dijit's portfolio (program-docs `PORTFOY.md`) are registered, each with its own
+glyph (30 glyphs, 13 engines). `GLYPHS_BY_ENGINE` and `PROGRAMS_BY_ENGINE` give them per engine;
+`GLYPHS` and `PROGRAMS` merge them.
 
-| Engine                           | Programs |
-| -------------------------------- | -------- |
-| `accommodation`                  | 9        |
-| `agriculture`                    | 6        |
-| `ai-tools`                       | 25       |
-| `bookkeeping-and-finance`        | 16       |
-| `business-intelligence`          | 3        |
-| `case-management`                | 23       |
-| `cutting-optimization`           | 5        |
-| `device-integration`             | 6        |
-| `exam-tools`                     | 3        |
-| `maintenance`                    | 6        |
-| `manufacturing-and-erp`          | 46       |
-| `marketplace-and-e-commerce`     | 6        |
-| `membership-courses-and-dues`    | 16       |
-| `practice-management`            | 13       |
-| `project-and-records`            | 8        |
-| `quality-safety-and-environment` | 17       |
-| `restaurant`                     | 4        |
-| `sales-crm`                      | 10       |
-| `salon`                          | 5        |
-| `service-and-work-order`         | 7        |
-| `shipping`                       | 1        |
-| `specialty-retail`               | 7        |
-| `trip-fleet-and-rental`          | 7        |
-| `workforce-and-hr`               | 15       |
+| Engine                        | Programs |
+| ----------------------------- | -------- |
+| `accommodation`               | 1        |
+| `bookkeeping-and-finance`     | 2        |
+| `manufacturing-and-erp`       | 1        |
+| `membership-courses-and-dues` | 4        |
+| `practice-management`         | 6        |
+| `project-and-records`         | 1        |
+| `restaurant`                  | 1        |
+| `sales-crm`                   | 1        |
+| `salon`                       | 2        |
+| `service-and-work-order`      | 5        |
+| `specialty-retail`            | 3        |
+| `trip-fleet-and-rental`       | 2        |
+| `workforce-and-hr`            | 1        |
 
-The service engine's glyphs (`car`, `tire`, `wrench`, `phone`, `washer`, `flame`, `snowflake`)
+The service engine's glyphs (`car`, `tire`, `wrench`, `phone`, `flame`)
 are the drawing references. The glyphs live in one file per engine
 (`lib/shared/glyphs/<engine>.ts`), drawn by the rules of [`STYLE.md`](./lib/shared/glyphs/STYLE.md).
 The drawer writes only `d`:

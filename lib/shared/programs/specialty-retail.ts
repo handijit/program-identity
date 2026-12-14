@@ -4,21 +4,11 @@
 import type { GlyphName } from "../glyphs";
 
 export const specialtyRetailPrograms = {
-  "geri-donusum": {
-    name: "Geri Dönüşüm Takip Programı",
-    glyph: "recycling-bale",
-  },
-  "cicekci-yonetim": { name: "Çiçekçi Yönetim Yazılımı", glyph: "tulip" },
-  kuyumcu: { name: "Kuyumcu Programı", glyph: "gold-ring-gem" },
   "market-otomasyon": {
     name: "Market Otomasyon Programı",
     glyph: "grocery-cart",
   },
-  "otomat-yonetim": {
-    name: "Otomat Yönetim Yazılımı",
-    glyph: "vending-machine",
-  },
-  perdeci: { name: "Perdeci Programı", glyph: "window-curtain" },
+  kuyumcu: { name: "Kuyumcu Programı", glyph: "gold-ring-gem" },
   "eczane-otomasyon": {
     name: "Eczane Otomasyon Programı",
     glyph: "medicine-box-capsule",
