@@ -15,7 +15,7 @@ npm init -y >/dev/null
 npm pkg set 'handijitProgram.name=Oto Servis Takip Programı' handijitProgram.glyph=car
 # --ignore-scripts as in CI: resvg's native binary is a prebuilt optional package, no install script.
 npm install --ignore-scripts --no-audit --no-fund --loglevel=error \
-  "$TARBALL" @handijitcom/ui@^3.21.0 @handijitcom/utils@^1.0.0 \
+  "$TARBALL" @handijitcom/ui@^4.0.0 @handijitcom/utils@^1.0.0 \
   react@^19.0.0 react-dom@^19.0.0 react-bootstrap-icons@^1.11.0
 
 cat > esm.mjs <<'JS'

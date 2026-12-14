@@ -6,6 +6,13 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-15
+
+### Changed
+
+- The peer `@handijitcom/ui` is `^3.0.0 || ^4.0.0`: a program on ui 4.0 installs without a peer
+  conflict. No code change.
+
 ## [2.0.0] - 2026-12-15
 
 ### Removed
