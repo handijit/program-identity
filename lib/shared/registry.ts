@@ -2,6 +2,7 @@ import { ProgramIdentityError } from "./errors";
 import { glyphOf, type GlyphName } from "./glyphs";
 import { displayName, programId } from "./names";
 import { PROGRAMS as ALL_PROGRAMS } from "./programs/all";
+import { INTERNAL_PROGRAMS as INTERNAL } from "./programs/internal";
 
 /** A registered program: its full name as in program-docs and its pictogram. */
 export type ProgramEntry = { readonly name: string; readonly glyph: GlyphName };
@@ -26,6 +27,12 @@ export type ProgramIdentity = {
  */
 export const PROGRAMS: ProgramRegistry = ALL_PROGRAMS;
 export { PROGRAMS_BY_ENGINE } from "./programs/all";
+
+/**
+ * Han Dijit's own development programs (`sablon`: the desktop template, `referans`: its reference):
+ * a logo like any program, but no product, so never in `PROGRAMS` or the store.
+ */
+export const INTERNAL_PROGRAMS: ProgramRegistry = INTERNAL;
 
 /**
  * Checks a registry: every key is its program's id, every glyph is in the library, and no two
@@ -58,7 +65,7 @@ export const assertValidRegistry = (registry: ProgramRegistry): void => {
  */
 export const resolveProgram = (
   declaration: ProgramDeclaration,
-  registry: ProgramRegistry = PROGRAMS
+  registry: ProgramRegistry = { ...PROGRAMS, ...INTERNAL_PROGRAMS }
 ): ProgramIdentity => {
   const { name, glyph } = declaration;
   const id = programId(name);

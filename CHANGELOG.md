@@ -6,6 +6,16 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-15
+
+### Added
+
+- `INTERNAL_PROGRAMS` and `INTERNAL_GLYPHS`: Han Dijit's own development programs, the desktop
+  template (`sablon`, "Şablon Programı", glyph `program-frame`) and its reference (`referans`,
+  "Referans Programı", glyph `bookmarked-page`). They take a logo like any program (D35) but are no
+  product: never in `PROGRAMS`, `PROGRAMS_BY_ENGINE` or the store. `resolveProgram` (and so
+  `handijit-program-identity build`) knows them.
+
 ## [1.2.0] - 2026-12-14
 
 ### Added
@@ -49,7 +59,8 @@ All notable changes to this package are documented here. The format follows
   (16…1024), the three layout SVGs, the in-app logo and the download page image (1200×630 and
   2400×1260), rendered with resvg and the bundled Archivo (SIL OFL 1.1).
 
-[Unreleased]: https://github.com/handijit/program-identity/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/handijit/program-identity/compare/v1.3.0...HEAD
+[1.3.0]: https://github.com/handijit/program-identity/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/handijit/program-identity/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/handijit/program-identity/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/handijit/program-identity/releases/tag/v1.0.0

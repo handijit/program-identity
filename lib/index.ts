@@ -8,6 +8,7 @@ export {
   GLYPHS,
   GLYPHS_BY_ENGINE,
   GLYPH_NAMES,
+  INTERNAL_GLYPHS,
   glyphOf,
   isGlyphName,
   type Glyph,
@@ -35,6 +36,7 @@ export {
   programId,
 } from "./shared/names";
 export {
+  INTERNAL_PROGRAMS,
   PROGRAMS,
   PROGRAMS_BY_ENGINE,
   assertValidRegistry,

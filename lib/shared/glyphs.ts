@@ -1,9 +1,16 @@
 import { ProgramIdentityError } from "./errors";
 import type { Glyph } from "./glyph";
-import { GLYPHS } from "./glyphs/all";
+import { GLYPHS as CATALOG_GLYPHS } from "./glyphs/all";
+import { internalGlyphs } from "./glyphs/internal";
 
 export type { Glyph } from "./glyph";
-export { GLYPHS, GLYPHS_BY_ENGINE } from "./glyphs/all";
+export { GLYPHS_BY_ENGINE } from "./glyphs/all";
+
+/** Every pictogram: the catalogue's, engine by engine, then Han Dijit's own development programs'. */
+export const GLYPHS = { ...CATALOG_GLYPHS, ...internalGlyphs } as const;
+
+/** The pictograms of Han Dijit's development programs (the template, the reference). */
+export const INTERNAL_GLYPHS = internalGlyphs;
 
 // Han Dijit's sector pictograms, one file per engine in ./glyphs, drawn in one stroke system
 // (./glyphs/STYLE.md) for this template, not taken from an icon set.

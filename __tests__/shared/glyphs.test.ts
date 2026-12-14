@@ -9,9 +9,12 @@ import {
   GLYPHS,
   GLYPHS_BY_ENGINE,
   glyphOf,
+  INTERNAL_GLYPHS,
+  INTERNAL_PROGRAMS,
   isGlyphName,
   PROGRAMS,
   PROGRAMS_BY_ENGINE,
+  resolveProgram,
 } from "../../lib/index";
 
 /** The drawn geometry's box on the 24 grid, as scripts/glyph-bounds.mjs measures it. */
@@ -46,7 +49,30 @@ describe("glyph library", () => {
       Object.keys(glyphs)
     );
     expect(names.length).toBe(new Set(names).size);
-    expect(names.length).toBe(GLYPH_NAMES.length);
+    const internal = Object.keys(INTERNAL_GLYPHS);
+    expect(names.some((name) => internal.includes(name))).toBe(false);
+    expect(names.length + internal.length).toBe(GLYPH_NAMES.length);
+  });
+
+  test("the development programs own the internal glyphs, outside the catalogue", () => {
+    expect(
+      Object.values(INTERNAL_PROGRAMS)
+        .map((entry) => entry.glyph as string)
+        .sort()
+    ).toEqual(Object.keys(INTERNAL_GLYPHS).sort());
+    for (const id of Object.keys(INTERNAL_PROGRAMS))
+      expect(Object.hasOwn(PROGRAMS, id)).toBe(false);
+    expect(
+      resolveProgram({ name: "Şablon Programı", glyph: "program-frame" })
+    ).toEqual({
+      id: "sablon",
+      name: "Şablon Programı",
+      displayName: "Han Dijit Şablon",
+      glyph: "program-frame",
+    });
+    expect(() =>
+      resolveProgram({ name: "Başka Program", glyph: "program-frame" })
+    ).toThrow(/belongs to "sablon"/);
   });
 
   test("every glyph belongs to a registered program of its engine, and every program's glyph exists once", () => {
