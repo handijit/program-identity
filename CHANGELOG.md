@@ -6,6 +6,13 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.0.2] - 2026-12-15
+
+### Changed
+
+- The registry follows program-docs: `kartli-pdks` is named "Kartlı PDKS Programı" (was "Kartlı PDKS
+  Sistemi"; display name "Han Dijit Kartlı PDKS"). Ids and glyphs are unchanged.
+
 ## [2.0.1] - 2026-12-15
 
 ### Changed

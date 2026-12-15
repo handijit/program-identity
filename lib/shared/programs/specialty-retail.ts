@@ -4,11 +4,11 @@
 import type { GlyphName } from "../glyphs";
 
 export const specialtyRetailPrograms = {
+  kuyumcu: { name: "Kuyumcu Programı", glyph: "gold-ring-gem" },
   "market-otomasyon": {
     name: "Market Otomasyon Programı",
     glyph: "grocery-cart",
   },
-  kuyumcu: { name: "Kuyumcu Programı", glyph: "gold-ring-gem" },
   "eczane-otomasyon": {
     name: "Eczane Otomasyon Programı",
     glyph: "medicine-box-capsule",

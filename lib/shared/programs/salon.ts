@@ -4,8 +4,8 @@
 import type { GlyphName } from "../glyphs";
 
 export const salonPrograms = {
-  kuafor: { name: "Kuaför Programı", glyph: "hair-dryer-blow" },
   "guzellik-merkezi": { name: "Güzellik Merkezi Programı", glyph: "lipstick" },
+  kuafor: { name: "Kuaför Programı", glyph: "hair-dryer-blow" },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

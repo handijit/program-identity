@@ -12,11 +12,11 @@ export const membershipCoursesAndDuesPrograms = {
     name: "Anaokulu Yönetim Yazılımı",
     glyph: "abc-toy-blocks",
   },
+  "site-yonetim": { name: "Site Yönetim Programı", glyph: "estate-gate" },
   "spor-kulubu-yonetim": {
     name: "Spor Kulübü Yönetim Yazılımı",
     glyph: "sports-club-crest",
   },
-  "site-yonetim": { name: "Site Yönetim Programı", glyph: "estate-gate" },
 } as const satisfies Readonly<
   Record<string, { readonly name: string; readonly glyph: GlyphName }>
 >;

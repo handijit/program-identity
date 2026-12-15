@@ -5,7 +5,7 @@ import type { GlyphName } from "../glyphs";
 
 export const workforceAndHrPrograms = {
   "kartli-pdks": {
-    name: "Kartlı PDKS Sistemi",
+    name: "Kartlı PDKS Programı",
     glyph: "proximity-card-reader",
   },
 } as const satisfies Readonly<

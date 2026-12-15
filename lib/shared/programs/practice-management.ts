@@ -4,11 +4,11 @@
 import type { GlyphName } from "../glyphs";
 
 export const practiceManagementPrograms = {
+  hasta: { name: "Hasta Takip Programı", glyph: "stethoscope" },
   "dis-klinigi-hasta": {
     name: "Diş Kliniği Hasta Takip Programı",
     glyph: "tooth-molar",
   },
-  hasta: { name: "Hasta Takip Programı", glyph: "stethoscope" },
   "veteriner-klinigi-hasta": {
     name: "Veteriner Kliniği Hasta Takip Programı",
     glyph: "veterinary-paw-cross",
