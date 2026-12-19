@@ -1,6 +1,6 @@
 # Drawing a Han Dijit pictogram
 
-Every Han Dijit desktop program has its own pictogram (D35). It sits on the cobalt tile in white,
+Every Han Dijit desktop program has its own pictogram (program-docs ORTAK.md §15). It sits on the cobalt tile in white,
 in the dock, the taskbar, a browser tab, the macOS menu bar (in black) and the website store. All
 of them are drawn in one system, so all of them read as one family.
 

@@ -51,7 +51,7 @@ const logoMarkup = (): string => {
 };
 
 /**
- * The tile of a program at a size, in its 100-unit space (D35): the cobalt karo with its glow,
+ * The tile of a program at a size, in its 100-unit space: the cobalt karo with its glow,
  * fading dot grid and thin white edge, the pictogram, and by size the deep cobalt band with the
  * official Han Dijit logo (96 px and up), a slim band (32–95 px) or no band with a heavier
  * pictogram (below 32 px).

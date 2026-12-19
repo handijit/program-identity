@@ -3,7 +3,7 @@ import { ProgramIdentityError } from "./errors";
 /** The brand every display name starts with. */
 export const BRAND_NAME = "Han Dijit";
 
-/** Words dropped from a program's name for its display name and id (D27, D28, D36). */
+/** Words dropped from a program's name for its display name and id (ORTAK.md §15). */
 export const GENERIC_WORDS: readonly string[] = [
   "Takip",
   "Programı",
@@ -52,13 +52,13 @@ const ownWords = (name: string): string[] => {
   return own;
 };
 
-/** "Han Dijit" + the name without the generic words (D28): "Oto Servis Takip Programı" → "Han Dijit Oto Servis". */
+/** "Han Dijit" + the name without the generic words: "Oto Servis Takip Programı" → "Han Dijit Oto Servis". */
 export const displayName = (name: string): string =>
   `${BRAND_NAME} ${ownWords(name).join(" ")}`;
 
 /**
- * The program's id (D36): the display name without "Han Dijit", Turkish letters in ASCII, kebab
- * case: "Oto Servis Takip Programı" → `oto-servis`. Repository, product record, download path,
+ * The program's id: the display name without "Han Dijit", Turkish letters in ASCII, kebab
+ * case: "Oto Servis Takip Programı" → `oto-servis`. Repository, product record, update feed path,
  * licence product and `com.handijit.<id>` use it.
  */
 export const programId = (name: string): string =>

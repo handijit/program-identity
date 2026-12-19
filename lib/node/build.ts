@@ -39,7 +39,7 @@ export type BuildOptions = {
 export type BuildResult = { program: ProgramIdentity; files: string[] };
 
 /**
- * Builds a program's identity set into `out`, every file named by the program's id (D36):
+ * Builds a program's identity set into `out`, every file named by the program's id:
  * `<id>.icns`, `<id>.ico`, `<id>.png` (1024), `png/<id>-<size>.png` (16…1024),
  * `svg/<id>-full|slim|none.svg`, `svg/<id>-logo.svg` (in-app) and
  * `download/<id>-1200x630.png`, `download/<id>-2400x1260.png`, and the tray icons:

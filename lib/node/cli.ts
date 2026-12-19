@@ -12,7 +12,7 @@ import { buildProgramIdentity } from "./build";
 export const USAGE = `Usage: handijit-program-identity build [--out <dir>]
 
 Reads "handijitProgram": { "name", "glyph" } from ./package.json and writes the program's
-icons (icns, ico, PNG set), SVGs, in-app logo and download page image into <dir> (default: build).`;
+icons (icns, ico, PNG set), SVGs, in-app logo and program page image into <dir> (default: build).`;
 
 /** The streams and folder the CLI works with; the bin passes the process's. */
 export type CliContext = {

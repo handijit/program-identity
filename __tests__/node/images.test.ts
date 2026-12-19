@@ -18,7 +18,7 @@ describe("images", () => {
     expect(macIconSvg("car", 64)).toContain('<rect y="86"');
   });
 
-  test("the download image: logo above the display name, a long name set smaller", () => {
+  test("the program page image: logo above the display name, a long name set smaller", () => {
     const short = downloadImageSvg("car", "Han Dijit Oto Servis", drawnWidth);
     expect(short).toContain('font-size="64"');
     expect(short).toContain(">Han Dijit Oto Servis</text>");

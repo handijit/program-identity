@@ -1,6 +1,6 @@
 import type { Glyph } from "./glyphs";
 
-/** The three layouts of the tile by pixel size (D35). */
+/** The three layouts of the tile by pixel size. */
 export type LayoutName = "full" | "slim" | "none";
 
 /** Where the band sits and the box the pictogram is sized into, in tile units (the tile is 100). */

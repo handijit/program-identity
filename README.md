@@ -3,9 +3,9 @@
 [![npm version](https://img.shields.io/npm/v/@handijitcom/program-identity.svg)](https://www.npmjs.com/package/@handijitcom/program-identity)
 [![license](https://img.shields.io/npm/l/@handijitcom/program-identity.svg)](./LICENSE)
 
-The logo template of every Han Dijit desktop program (program-docs D35). A program gives its
-**name** and a **glyph**; the package draws the logo and writes the app icons, the in-app logo
-and the download page image.
+The logo template of every Han Dijit desktop program (program-docs ORTAK.md §15). A program gives
+its **name** and a **glyph**; the package draws the logo and writes the app icons, the in-app logo
+and the program page image.
 
 - **One template.** A cobalt tile (rx 27.6) with a soft glow, a fading dot grid and a thin white
   edge; a Han Dijit sector pictogram on a 24 grid; by size, the deep cobalt band with the official
@@ -16,7 +16,7 @@ and the download page image.
   weight in every pictogram (3.4 from 128 px, 4 from 48, 5 from 24, 6.5 below).
 - **Single source.** Colours, the logo paths and the display font come from
   `@handijitcom/ui/design` (ORTAK.md section 15).
-- **Registry.** Two programs never share a glyph; the registry is keyed by the program id (D36).
+- **Registry.** Two programs never share a glyph; the registry is keyed by the program id (ORTAK.md §15).
 
 ## Installation
 
@@ -52,7 +52,7 @@ npx handijit-program-identity build --out icons
 | `<id>.png`, `png/<id>-<size>.png`                   | 1024, and 16, 24, 32, 48, 64, 128, 256, 512, 1024                                   |
 | `svg/<id>-full.svg`, `-slim.svg`, `-none.svg`       | the three layouts (256, 64, 16 px)                                                  |
 | `svg/<id>-logo.svg`                                 | the in-app logo (full layout, for a splash or about screen)                         |
-| `download/<id>-1200x630.png`, `-2400x1260.png`      | the download page image                                                             |
+| `download/<id>-1200x630.png`, `-2400x1260.png`      | the program page image                                                              |
 | `tray/<id>Template.png`, `tray/<id>Template@2x.png` | macOS tray (menu bar): the pictogram alone, pure black on transparent, 16 and 32 px |
 | `tray/<id>-tray.ico`                                | Windows tray: the tile at 16, 24, 32 (a black template vanishes on a dark taskbar)  |
 
@@ -68,8 +68,8 @@ import {
   programLogoSvg,
 } from "@handijitcom/program-identity";
 
-displayName("Oto Servis Takip Programı"); // "Han Dijit Oto Servis" (D28)
-programId("Beyaz Eşya Servis Takip Programı"); // "beyaz-esya-servis" (D36)
+displayName("Oto Servis Takip Programı"); // "Han Dijit Oto Servis"
+programId("Beyaz Eşya Servis Takip Programı"); // "beyaz-esya-servis"
 programLogoSvg({
   glyph: "car",
   size: 64,

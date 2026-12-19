@@ -14,7 +14,7 @@ const light = themes.light;
 const surface = effectValues.light.brandSurface;
 
 export const BRAND = {
-  /** The cobalt of the tile and the download image (cobalt 600). */
+  /** The cobalt of the tile and the program page image (cobalt 600). */
   primary: light.primary,
   /** The band and the end of the surface gradient (cobalt 800). */
   deep: light["brand-surface-deep"],

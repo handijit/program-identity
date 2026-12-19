@@ -2,7 +2,7 @@ import { describe, expect, test } from "vitest";
 
 import { displayName, programId } from "../../lib/index";
 
-describe("names (D28, D36)", () => {
+describe("names: display name and program id", () => {
   test.each([
     ["Oto Servis Takip Programı", "Han Dijit Oto Servis", "oto-servis"],
     [

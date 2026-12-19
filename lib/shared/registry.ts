@@ -7,7 +7,7 @@ import { INTERNAL_PROGRAMS as INTERNAL } from "./programs/internal";
 /** A registered program: its full name as in program-docs and its pictogram. */
 export type ProgramEntry = { readonly name: string; readonly glyph: GlyphName };
 
-/** The registry: program id (D36) → entry. */
+/** The registry: program id → entry. */
 export type ProgramRegistry = Readonly<Record<string, ProgramEntry>>;
 
 /** What a program declares in its package.json under `handijitProgram`. */
@@ -22,8 +22,8 @@ export type ProgramIdentity = {
 };
 
 /**
- * Every Han Dijit desktop program whose glyph is drawn, by id; two programs never share a glyph
- * (D35). Generated from program-docs/programlar/*.json by scripts/sync-programs.mjs.
+ * Every Han Dijit desktop program whose glyph is drawn, by id; two programs never share a glyph.
+ * Generated from program-docs/programlar/*.json by scripts/sync-programs.mjs.
  */
 export const PROGRAMS: ProgramRegistry = ALL_PROGRAMS;
 export { PROGRAMS_BY_ENGINE } from "./programs/all";

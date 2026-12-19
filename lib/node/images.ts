@@ -57,7 +57,7 @@ export const nameText = (
   `<text x="${DOWNLOAD_WIDTH / 2}" y="${baseline}" text-anchor="middle" font-family="${BRAND.display.family}" font-weight="${BRAND.display.weight}" font-size="${size}" letter-spacing="${(BRAND.display.tracking * size).toFixed(2)}" fill="${BRAND.onPrimary}">${escapeXml(displayName)}</text>`;
 
 /**
- * The download page image, 1200 × 630, on the brand surface (the website's cobalt gradient, glow
+ * The program page image, 1200 × 630, on the brand surface (the website's cobalt gradient, glow
  * and fading dot grid): the program's logo above its display name. `measure` gives the drawn width
  * of an SVG, so a long name is set smaller to stay within 1040 px.
  */
