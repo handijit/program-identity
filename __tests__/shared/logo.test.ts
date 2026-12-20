@@ -27,10 +27,10 @@ describe("programLogoSvg", () => {
     expect(full).toContain(
       '<rect y="74" width="100" height="26" fill="#0631b2"/>'
     );
-    expect(full).toContain('fill="#fb6041"');
+    expect(full).toContain('fill="#e54728"');
     const slim = programLogoSvg({ glyph: "flame", size: 95 });
     expect(slim).toContain('<rect y="86" width="100" height="14"');
-    expect(slim).not.toContain("#fb6041");
+    expect(slim).not.toContain("#e54728");
     const none = programLogoSvg({ glyph: "flame", size: 31 });
     expect(none).not.toContain("<rect y=");
     expect(none).not.toContain('stroke-opacity="0.22"');

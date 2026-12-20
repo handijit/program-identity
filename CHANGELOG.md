@@ -6,6 +6,15 @@ All notable changes to this package are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.0.3] - 2026-12-20
+
+### Changed
+
+- The Han Dijit logo's dot in the band follows the darker conversion coral of `@handijitcom/ui`
+  4.13.0 (TASARIM §7): `#fb6041` → `#e54728`. The colour is read from the installed ui when a logo
+  is drawn, so a program gets it by updating `@handijitcom/ui` to 4.13 or later; the peer range is
+  unchanged. The golden SVGs and tests carry the new value. No code change.
+
 ## [2.0.2] - 2026-12-15
 
 ### Changed
@@ -86,7 +95,11 @@ All notable changes to this package are documented here. The format follows
   (16…1024), the three layout SVGs, the in-app logo and the download page image (1200×630 and
   2400×1260), rendered with resvg and the bundled Archivo (SIL OFL 1.1).
 
-[Unreleased]: https://github.com/handijit/program-identity/compare/v1.3.0...HEAD
+[Unreleased]: https://github.com/handijit/program-identity/compare/v2.0.3...HEAD
+[2.0.3]: https://github.com/handijit/program-identity/compare/v2.0.2...v2.0.3
+[2.0.2]: https://github.com/handijit/program-identity/compare/v2.0.1...v2.0.2
+[2.0.1]: https://github.com/handijit/program-identity/compare/v2.0.0...v2.0.1
+[2.0.0]: https://github.com/handijit/program-identity/compare/v1.3.0...v2.0.0
 [1.3.0]: https://github.com/handijit/program-identity/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/handijit/program-identity/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/handijit/program-identity/compare/v1.0.0...v1.1.0

@@ -12,7 +12,7 @@ describe("images", () => {
   test("the mac icon draws the tile in 824 of 1024 px, its layout by the tile's size", () => {
     const big = macIconSvg("car", 1024);
     expect(big).toContain('<g transform="translate(100 100) scale(8.24)">');
-    expect(big).toContain("#fb6041");
+    expect(big).toContain("#e54728");
     // 16 px → a 12.9 px tile: no band.
     expect(macIconSvg("car", 16)).not.toContain('<rect y="86"');
     expect(macIconSvg("car", 64)).toContain('<rect y="86"');

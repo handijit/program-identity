@@ -14,8 +14,9 @@ and the program page image.
 - **Optical sizing.** Every pictogram gets the same drawn area (820, 1050, 1450 tile units² by
   layout), capped by the layout's box, centred on its drawn centre; the stroke is the same visual
   weight in every pictogram (3.4 from 128 px, 4 from 48, 5 from 24, 6.5 below).
-- **Single source.** Colours, the logo paths and the display font come from
-  `@handijitcom/ui/design` (ORTAK.md section 15).
+- **Single source.** Colours, the logo paths and the display font come from the installed
+  `@handijitcom/ui/design` when the logo is drawn (ORTAK.md section 15), so updating ui updates every
+  logo: the Han Dijit logo's dot is ui's `accent`, the coral `#e54728` from ui 4.13.
 - **Registry.** Two programs never share a glyph; the registry is keyed by the program id (ORTAK.md §15).
 
 ## Installation
